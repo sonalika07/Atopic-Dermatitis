@@ -1,0 +1,923 @@
+dataset,gsm,title,source,characteristics,group_in_your_AUTO_sheet,curated_group,curated_reason,curated_pair_id
+GSE121212,GSM3427868,AD_004_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_004
+GSE121212,GSM3427869,AD_004_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_004
+GSE121212,GSM3427870,AD_005_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_005
+GSE121212,GSM3427871,AD_005_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_005
+GSE121212,GSM3427872,AD_006_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_006
+GSE121212,GSM3427873,AD_006_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_006
+GSE121212,GSM3427874,AD_007_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_007
+GSE121212,GSM3427875,AD_007_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_007
+GSE121212,GSM3427876,AD_009_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_009
+GSE121212,GSM3427877,AD_009_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_009
+GSE121212,GSM3427878,AD_011_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_011
+GSE121212,GSM3427879,AD_011_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_011
+GSE121212,GSM3427880,AD_014_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_014
+GSE121212,GSM3427881,AD_014_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_014
+GSE121212,GSM3427882,AD_016_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_016
+GSE121212,GSM3427883,AD_016_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_016
+GSE121212,GSM3427884,AD_017_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_017
+GSE121212,GSM3427885,AD_017_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_017
+GSE121212,GSM3427886,AD_019_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_019
+GSE121212,GSM3427887,AD_019_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_019
+GSE121212,GSM3427888,AD_020_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_020
+GSE121212,GSM3427889,AD_020_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_020
+GSE121212,GSM3427890,AD_021_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_021
+GSE121212,GSM3427891,AD_021_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_021
+GSE121212,GSM3427892,AD_023_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_023
+GSE121212,GSM3427893,AD_023_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_023
+GSE121212,GSM3427894,AD_024_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_024
+GSE121212,GSM3427895,AD_024_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_024
+GSE121212,GSM3427896,AD_025_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_025
+GSE121212,GSM3427897,AD_025_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_025
+GSE121212,GSM3427898,AD_026_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_026
+GSE121212,GSM3427899,AD_026_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_026
+GSE121212,GSM3427900,AD_027_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_027
+GSE121212,GSM3427901,AD_027_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_027
+GSE121212,GSM3427902,AD_028_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_028
+GSE121212,GSM3427903,AD_028_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_028
+GSE121212,GSM3427904,AD_029_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_029
+GSE121212,GSM3427905,AD_029_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_029
+GSE121212,GSM3427906,AD_030_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_030
+GSE121212,GSM3427907,AD_030_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_030
+GSE121212,GSM3427908,AD_031_lesional,skin biopsy,patient's condition: AD ; skin type: lesional,AD_L,AD_L,CURATED: AD lesional,AD_031
+GSE121212,GSM3427909,AD_031_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_031
+GSE121212,GSM3427910,AD_032_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_032
+GSE121212,GSM3427911,CTRL_002_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427912,CTRL_003_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427913,CTRL_004_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427914,CTRL_006_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427915,CTRL_008_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427916,CTRL_009_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427917,CTRL_010_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427918,CTRL_011_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427919,CTRL_013_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427920,CTRL_014_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427921,CTRL_015_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427922,CTRL_016_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427923,CTRL_017_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427924,CTRL_018_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427925,CTRL_019_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427926,CTRL_020_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427927,CTRL_022_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427928,CTRL_024_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427929,CTRL_025_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427930,CTRL_026_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427931,CTRL_029_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427932,CTRL_030_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427933,CTRL_031_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427934,CTRL_032_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427935,CTRL_033_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427936,CTRL_034_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427937,CTRL_035_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427938,CTRL_036_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427939,CTRL_037_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427940,CTRL_038_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427941,CTRL_039_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427942,CTRL_040_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427943,CTRL_041_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427944,CTRL_042_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427945,CTRL_043_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427946,CTRL_044_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427947,CTRL_045_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427948,CTRL_046_healthy,skin biopsy,patient's condition: CTRL ; skin type: healthy,N,N,CURATED: healthy control,
+GSE121212,GSM3427949,PSO_001_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_001
+GSE121212,GSM3427950,PSO_001_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_001
+GSE121212,GSM3427951,PSO_002_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_002
+GSE121212,GSM3427952,PSO_002_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_002
+GSE121212,GSM3427953,PSO_003_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_003
+GSE121212,GSM3427954,PSO_003_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_003
+GSE121212,GSM3427955,PSO_005_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_005
+GSE121212,GSM3427956,PSO_005_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_005
+GSE121212,GSM3427957,PSO_006_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_006
+GSE121212,GSM3427958,PSO_006_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_006
+GSE121212,GSM3427959,PSO_007_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_007
+GSE121212,GSM3427960,PSO_007_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_007
+GSE121212,GSM3427961,PSO_008_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_008
+GSE121212,GSM3427962,PSO_008_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_008
+GSE121212,GSM3427963,PSO_009_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_009
+GSE121212,GSM3427964,PSO_009_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_009
+GSE121212,GSM3427965,PSO_011_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_011
+GSE121212,GSM3427966,PSO_011_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_011
+GSE121212,GSM3427967,PSO_012_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_012
+GSE121212,GSM3427968,PSO_012_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_012
+GSE121212,GSM3427969,PSO_014_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_014
+GSE121212,GSM3427970,PSO_014_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_014
+GSE121212,GSM3427971,PSO_015_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_015
+GSE121212,GSM3427972,PSO_015_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_015
+GSE121212,GSM3427973,PSO_016_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_016
+GSE121212,GSM3427974,PSO_016_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_016
+GSE121212,GSM3427975,PSO_017_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_017
+GSE121212,GSM3427976,PSO_017_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_017
+GSE121212,GSM3427977,PSO_018_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_018
+GSE121212,GSM3427978,PSO_018_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_018
+GSE121212,GSM3427979,PSO_020_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_020
+GSE121212,GSM3427980,PSO_020_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_020
+GSE121212,GSM3427981,PSO_023_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_023
+GSE121212,GSM3427982,PSO_023_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_023
+GSE121212,GSM3427983,PSO_024_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_024
+GSE121212,GSM3427984,PSO_024_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_024
+GSE121212,GSM3427985,PSO_027_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_027
+GSE121212,GSM3427986,PSO_027_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_027
+GSE121212,GSM3427987,PSO_028_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_028
+GSE121212,GSM3427988,PSO_028_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_028
+GSE121212,GSM3427989,PSO_029_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_029
+GSE121212,GSM3427990,PSO_029_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_029
+GSE121212,GSM3427991,PSO_030_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_030
+GSE121212,GSM3427992,PSO_030_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_030
+GSE121212,GSM3427993,PSO_031_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_031
+GSE121212,GSM3427994,PSO_031_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_031
+GSE121212,GSM3427995,PSO_033_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_033
+GSE121212,GSM3427996,PSO_033_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_033
+GSE121212,GSM3427997,PSO_034_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_034
+GSE121212,GSM3427998,PSO_035_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_035
+GSE121212,GSM3427999,PSO_035_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_035
+GSE121212,GSM3428000,PSO_036_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_036
+GSE121212,GSM3428001,PSO_036_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_036
+GSE121212,GSM3428002,PSO_037_lesional,skin biopsy,patient's condition: PSO ; skin type: lesional,PSO_L,PSO_L,CURATED: PSO lesional,PSO_037
+GSE121212,GSM3428003,PSO_037_non-lesional,skin biopsy,patient's condition: PSO ; skin type: non-lesional,PSO_NL,PSO_NL,CURATED: PSO non-lesional,PSO_037
+GSE121212,GSM3428004,AD_033_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_033
+GSE121212,GSM3428005,AD_033_chronic_lesion,skin biopsy,patient's condition: AD ; skin type: chronic_lesion,AD_L,AD_L,CURATED: AD chronic_lesion,AD_033
+GSE121212,GSM3428006,AD_034_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_034
+GSE121212,GSM3428007,AD_034_chronic_lesion,skin biopsy,patient's condition: AD ; skin type: chronic_lesion,AD_L,AD_L,CURATED: AD chronic_lesion,AD_034
+GSE121212,GSM3428008,AD_032_chronic_lesion,skin biopsy,patient's condition: AD ; skin type: chronic_lesion,AD_L,AD_L,CURATED: AD chronic_lesion,AD_032
+GSE121212,GSM3428009,AD_035_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_035
+GSE121212,GSM3428010,AD_035_chronic_lesion,skin biopsy,patient's condition: AD ; skin type: chronic_lesion,AD_L,AD_L,CURATED: AD chronic_lesion,AD_035
+GSE121212,GSM3428011,AD_036_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_036
+GSE121212,GSM3428012,AD_036_chronic_lesion,skin biopsy,patient's condition: AD ; skin type: chronic_lesion,AD_L,AD_L,CURATED: AD chronic_lesion,AD_036
+GSE121212,GSM3428013,AD_037_non-lesional,skin biopsy,patient's condition: AD ; skin type: non-lesional,AD_NL,AD_NL,CURATED: AD non-lesional,AD_037
+GSE121212,GSM3428014,AD_037_chronic_lesion,skin biopsy,patient's condition: AD ; skin type: chronic_lesion,AD_L,AD_L,CURATED: AD chronic_lesion,AD_037
+GSE16161,GSM405507,AD Chip#1,"AD, Leasional, Patient 0002",tissue: skin biopsy ; individual: Patient 0002 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405508,AD Chip#2,"AD, Leasional, Patient 0004",tissue: skin biopsy ; individual: Patient 0004 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405509,AD Chip#3,"AD, Leasional, Patient 0005",tissue: skin biopsy ; individual: Patient 0005 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405510,AD Chip#4,"AD, Leasional, Patient 0006",tissue: skin biopsy ; individual: Patient 0006 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405511,AD Chip#5,"AD, Leasional, Patient 0007",tissue: skin biopsy ; individual: Patient 0007 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405512,AD Chip#6,"AD, Leasional, Patient 0008",tissue: skin biopsy ; individual: Patient 0008 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405513,AD Chip#7,"AD, Leasional, Patient 0009",tissue: skin biopsy ; individual: Patient 0009 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405514,AD Chip#8,"AD, Leasional, Patient 0010",tissue: skin biopsy ; individual: Patient 0010 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405515,AD Chip#9,"AD, Leasional, Patient 0011",tissue: skin biopsy ; individual: Patient 0011 ; condition: atopic dermatitis (AD),AD_L,AD_L,lesional/AD keyword,
+GSE16161,GSM405531,Normal Chip#1,"Normal, ma, Patient 1",tissue: skin biopsy ; individual: Patient 1 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405532,Normal Chip#2,"Normal, ma, Patient 2",tissue: skin biopsy ; individual: Patient 2 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405533,Normal Chip#3,"Normal, ma, Patient 3",tissue: skin biopsy ; individual: Patient 3 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405534,Normal Chip#4,"Normal, ma, Patient 4",tissue: skin biopsy ; individual: Patient 4 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405535,Normal Chip#5,"Normal, ma, Patient 5",tissue: skin biopsy ; individual: Patient 5 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405536,Normal Chip#6,"Normal, ma, Patient 6",tissue: skin biopsy ; individual: Patient 6 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405537,Normal Chip#7,"Normal, ma, Patient 7",tissue: skin biopsy ; individual: Patient 7 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405538,Normal Chip#8,"Normal, ma, Patient 8",tissue: skin biopsy ; individual: Patient 8 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405539,Normal Chip#9,"Normal, ma, Patient 10",tissue: skin biopsy ; individual: Patient 10 ; condition: Normal,N,N,healthy/normal/control keyword,
+GSE16161,GSM405516,PS Chip#1,"Psoriasis, Leasional, Patient A",tissue: skin biopsy ; individual: Patient A ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405517,PS Chip#2,"Psoriasis, Leasional, Patient B",tissue: skin biopsy ; individual: Patient B ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405518,PS Chip#3,"Psoriasis, Leasional, Patient C",tissue: skin biopsy ; individual: Patient C ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405519,PS Chip#4,"Psoriasis, Leasional, Patient D",tissue: skin biopsy ; individual: Patient D ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405520,PS Chip#5,"Psoriasis, Leasional, Patient E",tissue: skin biopsy ; individual: Patient E ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405521,PS Chip#6,"Psoriasis, Leasional, Patient F",tissue: skin biopsy ; individual: Patient F ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405522,PS Chip#7,"Psoriasis, Leasional, Patient G",tissue: skin biopsy ; individual: Patient G ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405523,PS Chip#8,"Psoriasis, Leasional, Patient H",tissue: skin biopsy ; individual: Patient H ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405524,PS Chip#9,"Psoriasis, Leasional, Patient I",tissue: skin biopsy ; individual: Patient I ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405525,PS Chip#10,"Psoriasis, Leasional, Patient J",tissue: skin biopsy ; individual: Patient J ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405526,PS Chip#11,"Psoriasis, Leasional, Patient K",tissue: skin biopsy ; individual: Patient K ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405527,PS Chip#12,"Psoriasis, Leasional, Patient L",tissue: skin biopsy ; individual: Patient L ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405528,PS Chip#13,"Psoriasis, Leasional, Patient M",tissue: skin biopsy ; individual: Patient M ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405529,PS Chip#14,"Psoriasis, Leasional, Patient N",tissue: skin biopsy ; individual: Patient N ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE16161,GSM405530,PS Chip#15,"Psoriasis, Leasional, Patient O",tissue: skin biopsy ; individual: Patient O ; condition: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE32924,GSM815426,ANL Chip#23,ANL,tissue: skin ; individual: Patient P10 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P10
+GSE32924,GSM815427,AL Chip#24,AL,tissue: skin ; individual: Patient P10 ; condition: AL ; eczema severity: SCORAD: 37,AD_L,AD_L,CURATED: condition AL,Patient P10
+GSE32924,GSM815428,ANL Chip#25,ANL,tissue: skin ; individual: Patient P13 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P13
+GSE32924,GSM815429,AL Chip#26,AL,tissue: skin ; individual: Patient P13 ; condition: AL ; eczema severity: SCORAD: 51,AD_L,AD_L,CURATED: condition AL,Patient P13
+GSE32924,GSM815430,ANL Chip#27,ANL,tissue: skin ; individual: Patient P1 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P1
+GSE32924,GSM815431,AL Chip#28,AL,tissue: skin ; individual: Patient P1 ; condition: AL ; eczema severity: SCORAD: 36,AD_L,AD_L,CURATED: condition AL,Patient P1
+GSE32924,GSM815432,ANL Chip#29,ANL,tissue: skin ; individual: Patient P14 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P14
+GSE32924,GSM815433,AL Chip#30,AL,tissue: skin ; individual: Patient P14 ; condition: AL ; eczema severity: SCORAD: 33,AD_L,AD_L,CURATED: condition AL,Patient P14
+GSE32924,GSM815434,ANL Chip#31,ANL,tissue: skin ; individual: Patient P5 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P5
+GSE32924,GSM815435,AL Chip#32,AL,tissue: skin ; individual: Patient P5 ; condition: AL ; eczema severity: SCORAD: 57,AD_L,AD_L,CURATED: condition AL,Patient P5
+GSE32924,GSM815436,ANL Chip#33,ANL,tissue: skin ; individual: Patient P7 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P7
+GSE32924,GSM815437,AL Chip#34,AL,tissue: skin ; individual: Patient P7 ; condition: AL ; eczema severity: SCORAD: 56,AD_L,AD_L,CURATED: condition AL,Patient P7
+GSE32924,GSM815438,AL Chip#35,AL,tissue: skin ; individual: Patient P9 ; condition: AL ; eczema severity: SCORAD: 55,AD_L,AD_L,CURATED: condition AL,Patient P9
+GSE32924,GSM815439,ANL Chip#36,ANL,tissue: skin ; individual: Patient P2 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P2
+GSE32924,GSM815440,AL Chip#37,AL,tissue: skin ; individual: Patient P2 ; condition: AL ; eczema severity: SCORAD: 28,AD_L,AD_L,CURATED: condition AL,Patient P2
+GSE32924,GSM815441,ANL Chip#38,ANL,tissue: skin ; individual: Patient P8 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P8
+GSE32924,GSM815442,AL Chip#39,AL,tissue: skin ; individual: Patient P11 ; condition: AL ; eczema severity: SCORAD: 64,AD_L,AD_L,CURATED: condition AL,Patient P11
+GSE32924,GSM815443,ANL Chip#40,ANL,tissue: skin ; individual: Patient P6 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P6
+GSE32924,GSM815444,AL Chip#41,AL,tissue: skin ; individual: Patient P6 ; condition: AL ; eczema severity: SCORAD: 70,AD_L,AD_L,CURATED: condition AL,Patient P6
+GSE32924,GSM815445,ANL Chip#42,ANL,tissue: skin ; individual: Patient P12 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P12
+GSE32924,GSM815446,AL Chip#43,AL,tissue: skin ; individual: Patient P12 ; condition: AL ; eczema severity: SCORAD: 91.1,AD_L,AD_L,CURATED: condition AL,Patient P12
+GSE32924,GSM815447,ANL Chip#44,ANL,tissue: skin ; individual: Patient P3 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P3
+GSE32924,GSM815448,AL Chip#45,AL,tissue: skin ; individual: Patient P3 ; condition: AL ; eczema severity: SCORAD: 81,AD_L,AD_L,CURATED: condition AL,Patient P3
+GSE32924,GSM815449,ANL Chip#46,ANL,tissue: skin ; individual: Patient P4 ; condition: ANL ; eczema severity: SCORAD: 0,AD_L,AD_NL,CURATED: condition ANL,Patient P4
+GSE32924,GSM815450,AL Chip#47,AL,tissue: skin ; individual: Patient P4 ; condition: AL ; eczema severity: SCORAD: 97.5,AD_L,AD_L,CURATED: condition AL,Patient P4
+GSE32924,GSM815451,Normal Chip#1,Normal,tissue: skin ; individual: Patient N-1 ; condition: Normal ; eczema severity: SCORAD: 0,N,N,CURATED: condition NORMAL,
+GSE32924,GSM815452,Normal Chip#2,Normal,tissue: skin ; individual: Patient N-2 ; condition: Normal ; eczema severity: SCORAD: 0,N,N,CURATED: condition NORMAL,
+GSE32924,GSM815453,Normal Chip#3,Normal,tissue: skin ; individual: Patient N-3 ; condition: Normal ; eczema severity: SCORAD: 0,N,N,CURATED: condition NORMAL,
+GSE32924,GSM815454,Normal Chip#4,Normal,tissue: skin ; individual: Patient N-4 ; condition: Normal ; eczema severity: SCORAD: 0,N,N,CURATED: condition NORMAL,
+GSE32924,GSM815455,Normal Chip#5,Normal,tissue: skin ; individual: Patient N-5 ; condition: Normal ; eczema severity: SCORAD: 0,N,N,CURATED: condition NORMAL,
+GSE32924,GSM815456,Normal Chip#6,Normal,tissue: skin ; individual: Patient N-6 ; condition: Normal ; eczema severity: SCORAD: 0,N,N,CURATED: condition NORMAL,
+GSE32924,GSM815457,Normal Chip#7,Normal,tissue: skin ; individual: Patient N-7 ; condition: Normal ; eczema severity: SCORAD: 0,N,N,CURATED: condition NORMAL,
+GSE32924,GSM815458,Normal Chip#8,Normal,tissue: skin ; individual: Patient N-8 ; condition: Normal ; eczema severity: SCORAD: 0,N,N,CURATED: condition NORMAL,
+GSE36842,GSM902800,P110 - NL,skin and blood,patient: P110 ; group: NL ; scorad: 0 ; age: 67 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,AD_NL,AD_NL,CURATED: group NL; kit Nugen,P110
+GSE36842,GSM902801,P110 - ALS,skin and blood,patient: P110 ; group: ALS ; scorad: 54 ; age: 67 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L_ACUTE,CURATED: group ALS (acute lesion); kit Nugen,P110
+GSE36842,GSM902802,P110 - CLS,skin and blood,patient: P110 ; group: CLS ; scorad: 54 ; age: 67 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L,CURATED: group CLS (chronic lesion); kit Nugen,P110
+GSE36842,GSM902803,P111 - NL,skin and blood,patient: P111 ; group: NL ; scorad: 0 ; age: 33 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,AD_NL,AD_NL,CURATED: group NL; kit Nugen,P111
+GSE36842,GSM902804,P111 - ALS,skin and blood,patient: P111 ; group: ALS ; scorad: 50 ; age: 33 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L_ACUTE,CURATED: group ALS (acute lesion); kit Nugen,P111
+GSE36842,GSM902805,P111 - CLS,skin and blood,patient: P111 ; group: CLS ; scorad: 50 ; age: 33 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L,CURATED: group CLS (chronic lesion); kit Nugen,P111
+GSE36842,GSM902806,P112 - NL,skin and blood,patient: P112 ; group: NL ; scorad: 0 ; age: 45 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,AD_NL,AD_NL,CURATED: group NL; kit Nugen,P112
+GSE36842,GSM902807,P112 - ALS,skin and blood,patient: P112 ; group: ALS ; scorad: 63 ; age: 45 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L_ACUTE,CURATED: group ALS (acute lesion); kit Nugen,P112
+GSE36842,GSM902808,P112 - CLS,skin and blood,patient: P112 ; group: CLS ; scorad: 63 ; age: 45 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L,CURATED: group CLS (chronic lesion); kit Nugen,P112
+GSE36842,GSM902809,P113 - NL,skin and blood,patient: P113 ; group: NL ; scorad: 0 ; age: 52 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,AD_NL,AD_NL,CURATED: group NL; kit Nugen,P113
+GSE36842,GSM902810,P113 - ALS,skin and blood,patient: P113 ; group: ALS ; scorad: 40 ; age: 52 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L_ACUTE,CURATED: group ALS (acute lesion); kit Nugen,P113
+GSE36842,GSM902811,P113 - CLS,skin and blood,patient: P113 ; group: CLS ; scorad: 40 ; age: 52 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L,CURATED: group CLS (chronic lesion); kit Nugen,P113
+GSE36842,GSM902812,P114 - NL,skin and blood,patient: P114 ; group: NL ; scorad: 0 ; age: 20 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,AD_NL,AD_NL,CURATED: group NL; kit Nugen,P114
+GSE36842,GSM902813,P114 - ALS,skin and blood,patient: P114 ; group: ALS ; scorad: 49 ; age: 20 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L_ACUTE,CURATED: group ALS (acute lesion); kit Nugen,P114
+GSE36842,GSM902814,P114 - CLS,skin and blood,patient: P114 ; group: CLS ; scorad: 49 ; age: 20 ; family history of atopy: No ; elevated ige: No ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L,CURATED: group CLS (chronic lesion); kit Nugen,P114
+GSE36842,GSM902815,P115 - NL,skin and blood,patient: P115 ; group: NL ; scorad: 0 ; age: 33 ; family history of atopy: Yes ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,AD_NL,AD_NL,CURATED: group NL; kit Nugen,P115
+GSE36842,GSM902816,P115 - ALS,skin and blood,patient: P115 ; group: ALS ; scorad: 43 ; age: 33 ; family history of atopy: Yes ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L_ACUTE,CURATED: group ALS (acute lesion); kit Nugen,P115
+GSE36842,GSM902817,P115 - CLS,skin and blood,patient: P115 ; group: CLS ; scorad: 43 ; age: 33 ; family history of atopy: Yes ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L,CURATED: group CLS (chronic lesion); kit Nugen,P115
+GSE36842,GSM902818,P116 - NL,skin and blood,patient: P116 ; group: NL ; scorad: 0 ; age: 26 ; family history of atopy: Yes ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,AD_NL,AD_NL,CURATED: group NL; kit Nugen,P116
+GSE36842,GSM902819,P116 - ALS,skin and blood,patient: P116 ; group: ALS ; scorad: 59 ; age: 26 ; family history of atopy: Yes ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L_ACUTE,CURATED: group ALS (acute lesion); kit Nugen,P116
+GSE36842,GSM902820,P116 - CLS,skin and blood,patient: P116 ; group: CLS ; scorad: 59 ; age: 26 ; family history of atopy: Yes ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,AD_L,CURATED: group CLS (chronic lesion); kit Nugen,P116
+GSE36842,GSM902821,P10 - ALS,skin and blood,patient: P10 ; group: ALS ; scorad: 62 ; age: 41 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Nugen ; cycles: 1Amp,N,EXCLUDE,CURATED: kit Nugen differs from this patient's NL sample (Ambion),P10
+GSE36842,GSM902822,P10 - NL,skin and blood,patient: P10 ; group: NL ; scorad: 0 ; age: 40 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Ambion ; cycles: 1Amp,AD_NL,AD_NL,CURATED: group NL; kit Ambion,P10
+GSE36842,GSM902823,P10 - CLS,skin and blood,patient: P10 ; group: CLS ; scorad: 37 ; age: 40 ; family history of atopy: No ; elevated ige: Yes ; eosinophil count: Normal ; filaggrin mutation: Negative ; kit: Ambion ; cycles: 1Amp,N,AD_L,CURATED: group CLS (chronic lesion); kit Ambion,P10
+GSE36842,GSM902824,N-1 - Normal,skin and blood,patient: N-1 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 1Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902825,N-2 - Normal,skin and blood,patient: N-2 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 1Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902826,N-3 - Normal,skin and blood,patient: N-3 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 1Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902827,N-4 - Normal,skin and blood,patient: N-4 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 1Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902828,N-5 - Normal,skin and blood,patient: N-5 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 1Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902829,N-6 - Normal,skin and blood,patient: N-6 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 1Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902830,N-7 - Normal,skin and blood,patient: N-7 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 1Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902831,N-8 - Normal,skin and blood,patient: N-8 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 1Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902832,N-10 - Normal,skin and blood,patient: N-10 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 2Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902833,N2-1 - Normal,skin and blood,patient: N2-1 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 2Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902834,N2-2 - Normal,skin and blood,patient: N2-2 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 2Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902835,N2-3 - Normal,skin and blood,patient: N2-3 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 2Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902836,N2-4 - Normal,skin and blood,patient: N2-4 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 2Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902837,N2-5 - Normal,skin and blood,patient: N2-5 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 2Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE36842,GSM902838,N2-6 - Normal,skin and blood,patient: N2-6 ; group: Normal ; scorad: 0 ; kit: Ambion ; cycles: 2Amp,N,EXCLUDE,CURATED: normal amplified with Ambion kit; kit confounded with diagnosis,
+GSE5667,GSM132623,skin_normal_Healthy1 (U133A),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:normal_Age:35years_Gender:female_Race:white,N,N,healthy/normal/control keyword,
+GSE5667,GSM132624,skin_normal_Healthy2 (U133A),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:normal_Age:26years_Gender:male_Race:white,N,N,healthy/normal/control keyword,
+GSE5667,GSM132625,skin_normal_Healthy3 (U133A),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:normal_Age:28years_Gender:male_Race:white,N,N,healthy/normal/control keyword,
+GSE5667,GSM132626,skin_normal_Healthy4 (U133A),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:normal_Age:22years_Gender:female_Race:white,N,N,healthy/normal/control keyword,
+GSE5667,GSM132627,skin_normal_Healthy5 (U133A),skin(dermis and epidermis)_upper leg,Tissue:skin(dermis and epidermis)_Source:upper leg_Health status:normal_Age:32years_Gender:male_Race:white,N,N,healthy/normal/control keyword,
+GSE5667,GSM132628,skin_nonlesional atopic dermatitis skin_NLAD1 (U133A),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:atopic dermatitis_Disease Severity:severe_Skin status:nonlesional_Age:44years_Gender:female_Race:black,AD_NL,AD_NL,non-lesional keyword,1
+GSE5667,GSM132629,skin_nonlesional atopic dermatitis skin_NLAD2 (U133A),skin(dermis and epidermis)_upper leg,Tissue:skin(dermis and epidermis)_Source:upper leg_Health status:atopic dermatitis_Disease Severity:severe_Skin status:nonlesional_Age:19years_Gender:male_Race:hispanic,AD_NL,AD_NL,non-lesional keyword,2
+GSE5667,GSM132630,skin_nonlesional atopic dermatitis skin_NLAD3 (U133A),skin(dermis and epidermis)_mid arm,Tissue:skin(dermis and epidermis)_Source:mid arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:nonlesional_Age:18years_Gender:male_Race:asian,AD_NL,AD_NL,non-lesional keyword,3
+GSE5667,GSM132631,skin_nonlesional atopic dermatitis skin_NLAD4 (U133A),skin(dermis and epidermis)_upper back,Tissue:skin(dermis and epidermis)_Source:upper back_Health status:atopic dermatitis_Disease Severity:severe_Skin status:nonlesional_Age:38years_Gender:male_Race:white,AD_NL,AD_NL,non-lesional keyword,4
+GSE5667,GSM132632,skin_nonlesional atopic dermatitis skin_NLAD5 (U133A),skin(dermis and epidermis)_mid arm,Tissue:skin(dermis and epidermis)_Source:mid arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:nonlesional_Age:32years_Gender:female_Race:asian,AD_NL,AD_NL,non-lesional keyword,5
+GSE5667,GSM132633,skin_nonlesional atopic dermatitis skin_NLAD6 (U133A),skin(dermis and epidermis)_lower arm,Tissue:skin(dermis and epidermis)_Source:lower arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:nonlesional_Age:39years_Gender:male_Race:white,AD_NL,AD_NL,non-lesional keyword,6
+GSE5667,GSM132634,skin_Lesional atopic dermatitis skin_LAD1 (U133A),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:atopic dermatitis_Disease Severity:severe_Skin status:lesional_Age:44years_Gender:female_Race:black,AD_L,AD_L,lesional/AD keyword,1
+GSE5667,GSM132635,skin_lesional atopic dermatitis skin_LAD2 (U133A),skin(dermis and epidermis)_upper leg,Tissue:skin(dermis and epidermis)_Source:upper leg_Health status:atopic dermatitis_Disease Severity:severe_Skin status:lesional_Age:19years_Gender:male_Race:hispanic,AD_L,AD_L,lesional/AD keyword,2
+GSE5667,GSM132636,skin_lesional atopic dermatitis skin_LAD3 (U133A),skin(dermis and epidermis)_mid arm,Tissue:skin(dermis and epidermis)_Source:mid arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:lesional_Age:18years_Gender:male_Race:asian,AD_L,AD_L,lesional/AD keyword,3
+GSE5667,GSM132637,skin_lesional atopic dermatitis skin_LAD4 (U133A),skin(dermis and epidermis)_upper back,Tissue:skin(dermis and epidermis)_Source:upper back_Health status:atopic dermatitis_Disease Severity:severe_Skin status:lesional_Age:38years_Gender:male_Race:white,AD_L,AD_L,lesional/AD keyword,4
+GSE5667,GSM132638,skin_lesional atopic dermatitis skin_LAD5 (U133A),skin(dermis and epidermis)_mid arm,Tissue:skin(dermis and epidermis)_Source:mid arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:lesional_Age:32years_Gender:female_Race:asian,AD_L,AD_L,lesional/AD keyword,5
+GSE5667,GSM132639,skin_lesional atopic dermatitis skin_LAD6 (U133A),skin(dermis and epidermis)_lower arm,Tissue:skin(dermis and epidermis)_Source:lower arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:lesional_Age:39years_Gender:male_Race:white,AD_L,AD_L,lesional/AD keyword,6
+GSE5667,GSM132640,skin_normal_Healthy1 (U133B),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:normal_Age:35years_Gender:female_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132641,skin_normal_Healthy2 (U133B),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:normal_Age:26years_Gender:male_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132642,skin_normal_Healthy3 (U133B),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:normal_Age:28years_Gender:male_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132643,skin_normal_Healthy4 (U133B),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:normal_Age:22years_Gender:female_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132644,skin_normal_Healthy5 (U133B),skin(dermis and epidermis)_upper leg,Tissue:skin(dermis and epidermis)_Source:upper leg_Health status:normal_Age:32years_Gender:male_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132645,skin_nonlesional atopic dermatitis skin_NLAD1 (U133B),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:atopic dermatitis_Disease Severity:severe_Skin status:nonlesional_Age:44years_Gender:female_Race:black,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132646,skin_nonlesional atopic dermatitis skin_NLAD2 (U133B),skin(dermis and epidermis)_upper leg,Tissue:skin(dermis and epidermis)_Source:upper leg_Health status:atopic dermatitis_Disease Severity:severe_Skin status:nonlesional_Age:19years_Gender:male_Race:hispanic,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132647,skin_nonlesional atopic dermatitis skin_NLAD3 (U133B),skin(dermis and epidermis)_mid arm,Tissue:skin(dermis and epidermis)_Source:mid arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:nonlesional_Age:18years_Gender:male_Race:asian,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132648,skin_nonlesional atopic dermatitis skin_NLAD4 (U133B),skin(dermis and epidermis)_upper back,Tissue:skin(dermis and epidermis)_Source:upper back_Health status:atopic dermatitis_Disease Severity:severe_Skin status:nonlesional_Age:38years_Gender:male_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132649,skin_nonlesional atopic dermatitis skin_NLAD5 (U133B),skin(dermis and epidermis)_mid arm,Tissue:skin(dermis and epidermis)_Source:mid arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:nonlesional_Age:32years_Gender:female_Race:asian,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132650,skin_nonlesional atopic dermatitis skin_NLAD6 (U133B),skin(dermis and epidermis)_lower arm,Tissue:skin(dermis and epidermis)_Source:lower arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:nonlesional_Age:39years_Gender:male_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132651,skin_Lesional atopic dermatitis skin_LAD1 (U133B),skin(dermis and epidermis)_upper arm,Tissue:skin(dermis and epidermis)_Source:upper arm_Health status:atopic dermatitis_Disease Severity:severe_Skin status:lesional_Age:44years_Gender:female_Race:black,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132652,skin_lesional atopic dermatitis skin_LAD2 (U133B),skin(dermis and epidermis)_upper leg,Tissue:skin(dermis and epidermis)_Source:upper leg_Health status:atopic dermatitis_Disease Severity:severe_Skin status:lesional_Age:19years_Gender:male_Race:hispanic,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132653,skin_lesional atopic dermatitis skin_LAD3 (U133B),skin(dermis and epidermis)_mid arm,Tissue:skin(dermis and epidermis)_Source:mid arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:lesional_Age:18years_Gender:male_Race:asian,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132654,skin_lesional atopic dermatitis skin_LAD4 (U133B),skin(dermis and epidermis)_upper back,Tissue:skin(dermis and epidermis)_Source:upper back_Health status:atopic dermatitis_Disease Severity:severe_Skin status:lesional_Age:38years_Gender:male_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132655,skin_lesional atopic dermatitis skin_LAD5 (U133B),skin(dermis and epidermis)_mid arm,Tissue:skin(dermis and epidermis)_Source:mid arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:lesional_Age:32years_Gender:female_Race:asian,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE5667,GSM132656,skin_lesional atopic dermatitis skin_LAD6 (U133B),skin(dermis and epidermis)_lower arm,Tissue:skin(dermis and epidermis)_Source:lower arm_Health status:atopic dermatitis_Disease Severity:mild/moderate_Skin status:lesional_Age:39years_Gender:male_Race:white,EXCLUDE,EXCLUDE,platform GPL97 not used for this dataset,
+GSE6012,GSM138345,atopic eczema P1,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138346,atopic eczema P2,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138347,atopic eczema P3,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138348,atopic eczema P4,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138349,atopic eczema P5,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138350,atopic eczema P6,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138351,atopic eczema P7,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138352,atopic eczema P8,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138353,atopic eczema P9,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138354,atopic eczema P10,Skinbiopsy from patient with atopic eczema,Atopic eczema,N,AD_L,CURATED: title 'atopic eczema Pn' (patient biopsy),
+GSE6012,GSM138355,healthy control C1,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138356,healthy control C2,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138357,healthy control C4,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138358,healthy control C3,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138359,healthy control C5,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138360,healthy control C6,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138361,healthy control C7,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138362,healthy control C8,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138363,healthy control C9,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE6012,GSM138364,healthy control C10,Skinbiopsy from healthy controls,Atopic eczema,N,N,CURATED: title 'healthy control Cn',
+GSE75890,GSM1969475,Pso #1,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969476,Pso #2,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969477,Pso #4,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969478,NN #6,Healthy skin,tissue: Skin ; diagnosis: Healthy,N,N,healthy/normal/control keyword,
+GSE75890,GSM1969479,NN #7,Healthy skin,tissue: Skin ; diagnosis: Healthy,N,N,healthy/normal/control keyword,
+GSE75890,GSM1969480,NN #8,Healthy skin,tissue: Skin ; diagnosis: Healthy,N,N,healthy/normal/control keyword,
+GSE75890,GSM1969481,NN #9,Healthy skin,tissue: Skin ; diagnosis: Healthy,N,N,healthy/normal/control keyword,
+GSE75890,GSM1969482,ADex #11,Extrinsic AD lesional skin,tissue: Skin ; diagnosis: Extrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969483,ADex #12,Extrinsic AD lesional skin,tissue: Skin ; diagnosis: Extrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969484,ADin #15,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969485,ADex #16,Extrinsic AD lesional skin,tissue: Skin ; diagnosis: Extrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969486,ADin #17,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969487,Pso #18,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969488,Pso #19,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969489,Pso #20,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969490,Pso #21,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969491,Pso #22,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969492,Pso #23,Psoriasis plaque,tissue: Skin ; diagnosis: Psoriasis,PSO_L,PSO_L,psoriasis lesional,
+GSE75890,GSM1969493,NN #24,Healthy skin,tissue: Skin ; diagnosis: Healthy,N,N,healthy/normal/control keyword,
+GSE75890,GSM1969494,NN #25,Healthy skin,tissue: Skin ; diagnosis: Healthy,N,N,healthy/normal/control keyword,
+GSE75890,GSM1969495,NN #26,Healthy skin,tissue: Skin ; diagnosis: Healthy,N,N,healthy/normal/control keyword,
+GSE75890,GSM1969496,NN #27,Healthy skin,tissue: Skin ; diagnosis: Healthy,N,N,healthy/normal/control keyword,
+GSE75890,GSM1969497,ADex #28,Extrinsic AD lesional skin,tissue: Skin ; diagnosis: Extrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969498,ADex #29,Extrinsic AD lesional skin,tissue: Skin ; diagnosis: Extrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969499,ADin #30,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969500,ADin #31,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969501,ADin #32,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969502,ADin #33,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969503,ADin #34,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969504,ADin #35,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE75890,GSM1969505,ADin #36,Intrinsic AD lesional skin,tissue: Skin ; diagnosis: Intrinsic atopic dermatitis,AD_L,AD_L,lesional/AD keyword,
+GSE27887,GSM688738,"P7, POST, ANL non-lesional","P7, POST, ANL",treatment: NB-UVB ; patient: P7 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P7
+GSE27887,GSM688739,"P7, POST, AL lesional","P7, POST, AL",treatment: NB-UVB ; patient: P7 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P7
+GSE27887,GSM688740,"P1, POST, ANL non-lesional","P1, POST, ANL",treatment: NB-UVB ; patient: P1 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P1
+GSE27887,GSM688741,"P1, POST, AL lesional","P1, POST, AL",treatment: NB-UVB ; patient: P1 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P1
+GSE27887,GSM688742,"P10, POST, ANL non-lesional","P10, POST, ANL",treatment: NB-UVB ; patient: P10 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P10
+GSE27887,GSM688743,"P10, POST, AL lesional","P10, POST, AL",treatment: NB-UVB ; patient: P10 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P10
+GSE27887,GSM688744,"P2, POST, ANL non-lesional","P2, POST, ANL",treatment: NB-UVB ; patient: P2 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P2
+GSE27887,GSM688745,"P2, POST, AL lesional","P2, POST, AL",treatment: NB-UVB ; patient: P2 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P2
+GSE27887,GSM688746,"P4, POST, ANL non-lesional","P4, POST, ANL",treatment: NB-UVB ; patient: P4 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P4
+GSE27887,GSM688747,"P4, POST, AL lesional","P4, POST, AL",treatment: NB-UVB ; patient: P4 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P4
+GSE27887,GSM688748,"P6, POST, ANL non-lesional","P6, POST, ANL",treatment: NB-UVB ; patient: P6 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P6
+GSE27887,GSM688749,"P6, POST, AL lesional","P6, POST, AL",treatment: NB-UVB ; patient: P6 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P6
+GSE27887,GSM688750,"P5, POST, ANL non-lesional","P5, POST, ANL",treatment: NB-UVB ; patient: P5 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P5
+GSE27887,GSM688751,"P5, POST, AL lesional","P5, POST, AL",treatment: NB-UVB ; patient: P5 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P5
+GSE27887,GSM688752,"P8, POST, ANL non-lesional","P8, POST, ANL",treatment: NB-UVB ; patient: P8 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P8
+GSE27887,GSM688753,"P8, POST, AL lesional","P8, POST, AL",treatment: NB-UVB ; patient: P8 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P8
+GSE27887,GSM688754,"P3, POST, ANL non-lesional","P3, POST, ANL",treatment: NB-UVB ; patient: P3 ; time: post-treatment ; tissue: non-lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P3
+GSE27887,GSM688755,"P3, POST, AL lesional","P3, POST, AL",treatment: NB-UVB ; patient: P3 ; time: post-treatment ; tissue: lesional skin ; scorad: 0,EXCLUDE,EXCLUDE,follow-up / on-treatment sample (baseline-only dataset),P3
+GSE27887,GSM688756,"P7, PRE, ANL non-lesional","P7, PRE, ANL",treatment: NB-UVB ; patient: P7 ; time: pre-treatment ; tissue: non-lesional skin ; scorad: 0,AD_NL,AD_NL,non-lesional keyword,P7
+GSE27887,GSM688757,"P7, PRE, AL lesional","P7, PRE, AL",treatment: NB-UVB ; patient: P7 ; time: pre-treatment ; tissue: lesional skin ; scorad: 55,AD_L,AD_L,lesional/AD keyword,P7
+GSE27887,GSM688758,"P9, PRE, ANL non-lesional","P9, PRE, ANL",treatment: NB-UVB ; patient: P9 ; time: pre-treatment ; tissue: non-lesional skin ; scorad: 0,AD_NL,AD_NL,non-lesional keyword,P9
+GSE27887,GSM688759,"P9, PRE, AL lesional","P9, PRE, AL",treatment: NB-UVB ; patient: P9 ; time: pre-treatment ; tissue: lesional skin ; scorad: 76,AD_L,AD_L,lesional/AD keyword,P9
+GSE27887,GSM688760,"P1, PRE, ANL non-lesional","P1, PRE, ANL",treatment: NB-UVB ; patient: P1 ; time: pre-treatment ; tissue: non-lesional skin ; scorad: 0,AD_NL,AD_NL,non-lesional keyword,P1
+GSE27887,GSM688761,"P1, PRE, AL lesional","P1, PRE, AL",treatment: NB-UVB ; patient: P1 ; time: pre-treatment ; tissue: lesional skin ; scorad: 37,AD_L,AD_L,lesional/AD keyword,P1
+GSE27887,GSM688762,"P10, PRE, ANL non-lesional","P10, PRE, ANL",treatment: NB-UVB ; patient: P10 ; time: pre-treatment ; tissue: non-lesional skin ; scorad: 0,AD_NL,AD_NL,non-lesional keyword,P10
+GSE27887,GSM688763,"P10, PRE, AL lesional","P10, PRE, AL",treatment: NB-UVB ; patient: P10 ; time: pre-treatment ; tissue: lesional skin ; scorad: 70,AD_L,AD_L,lesional/AD keyword,P10
+GSE27887,GSM688764,"P2, PRE, ANL non-lesional","P2, PRE, ANL",treatment: NB-UVB ; patient: P2 ; time: pre-treatment ; tissue: non-lesional skin ; scorad: 0,AD_NL,AD_NL,non-lesional keyword,P2
+GSE27887,GSM688765,"P2, PRE, AL lesional","P2, PRE, AL",treatment: NB-UVB ; patient: P2 ; time: pre-treatment ; tissue: lesional skin ; scorad: 51,AD_L,AD_L,lesional/AD keyword,P2
+GSE27887,GSM688766,"P4, PRE, ANL non-lesional","P4, PRE, ANL",treatment: NB-UVB ; patient: P4 ; time: pre-treatment ; tissue: non-lesional skin ; scorad: 0,AD_NL,AD_NL,non-lesional keyword,P4
+GSE27887,GSM688767,"P4, PRE, AL lesional","P4, PRE, AL",treatment: NB-UVB ; patient: P4 ; time: pre-treatment ; tissue: lesional skin ; scorad: 33,AD_L,AD_L,lesional/AD keyword,P4
+GSE27887,GSM688768,"P6, PRE, AL lesional","P6, PRE, AL",treatment: NB-UVB ; patient: P6 ; time: pre-treatment ; tissue: lesional skin ; scorad: 0,AD_L,AD_L,lesional/AD keyword,P6
+GSE27887,GSM688769,"P5, PRE, ANL non-lesional","P5, PRE, ANL",treatment: NB-UVB ; patient: P5 ; time: pre-treatment ; tissue: non-lesional skin ; scorad: 57,AD_NL,AD_NL,non-lesional keyword,P5
+GSE27887,GSM688770,"P8, PRE, AL lesional","P8, PRE, AL",treatment: NB-UVB ; patient: P8 ; time: pre-treatment ; tissue: lesional skin ; scorad: 0,AD_L,AD_L,lesional/AD keyword,P8
+GSE27887,GSM688771,"P3, PRE, ANL non-lesional","P3, PRE, ANL",treatment: NB-UVB ; patient: P3 ; time: pre-treatment ; tissue: non-lesional skin ; scorad: 36,AD_NL,AD_NL,non-lesional keyword,P3
+GSE27887,GSM688772,"P3, PRE, AL lesional","P3, PRE, AL",treatment: NB-UVB ; patient: P3 ; time: pre-treatment ; tissue: lesional skin ; scorad: 0,AD_L,AD_L,lesional/AD keyword,P3
+GSE58558,GSM1413895,I-1 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 45 ; gender: M ; scorad: 56,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-1
+GSE58558,GSM1413896,I-1 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 45 ; gender: M ; scorad: 56,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-1
+GSE58558,GSM1413897,I-1 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 45 ; gender: M ; scorad: 15,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-1
+GSE58558,GSM1413898,I-1 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 45 ; gender: M ; scorad: 15,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-1
+GSE58558,GSM1413899,I-1 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 45 ; gender: M ; scorad: 8,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-1
+GSE58558,GSM1413900,I-1 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 45 ; gender: M ; scorad: 8,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-1
+GSE58558,GSM1413901,I-3 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 49 ; gender: F ; scorad: 56,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-3
+GSE58558,GSM1413902,I-3 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 49 ; gender: F ; scorad: 56,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-3
+GSE58558,GSM1413903,I-3 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 49 ; gender: F ; scorad: 24,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-3
+GSE58558,GSM1413904,I-3 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 49 ; gender: F ; scorad: 24,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-3
+GSE58558,GSM1413905,I-3 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 49 ; gender: F ; scorad: 8,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-3
+GSE58558,GSM1413906,I-3 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 49 ; gender: F ; scorad: 8,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-3
+GSE58558,GSM1413907,I-4 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 48 ; gender: M ; scorad: 51,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-4
+GSE58558,GSM1413908,I-4 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 48 ; gender: M ; scorad: 51,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-4
+GSE58558,GSM1413909,I-4 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 48 ; gender: M ; scorad: 18,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-4
+GSE58558,GSM1413910,I-4 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 48 ; gender: M ; scorad: 18,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-4
+GSE58558,GSM1413911,I-4 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 48 ; gender: M ; scorad: 7,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-4
+GSE58558,GSM1413912,I-4 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 48 ; gender: M ; scorad: 7,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-4
+GSE58558,GSM1413913,I-5 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 45,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-5
+GSE58558,GSM1413914,I-5 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 45,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-5
+GSE58558,GSM1413915,I-5 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: F ; scorad: NA,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-5
+GSE58558,GSM1413916,I-5 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 59 ; gender: F ; scorad: NA,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-5
+GSE58558,GSM1413917,I-5 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 15,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-5
+GSE58558,GSM1413918,I-5 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 15,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-5
+GSE58558,GSM1413919,I-6 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 50 ; gender: F ; scorad: 44,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-6
+GSE58558,GSM1413920,I-6 2,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 50 ; gender: F ; scorad: 21,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-6
+GSE58558,GSM1413921,I-6 3,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 50 ; gender: F ; scorad: 21,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-6
+GSE58558,GSM1413922,I-10 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 67 ; gender: F ; scorad: 53,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-10
+GSE58558,GSM1413923,I-10 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 67 ; gender: F ; scorad: 53,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-10
+GSE58558,GSM1413924,I-10 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 67 ; gender: F ; scorad: 14,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-10
+GSE58558,GSM1413925,I-10 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 67 ; gender: F ; scorad: 14,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-10
+GSE58558,GSM1413926,I-10 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 67 ; gender: F ; scorad: 6,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-10
+GSE58558,GSM1413927,I-10 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 67 ; gender: F ; scorad: 6,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-10
+GSE58558,GSM1413928,I-11 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 40 ; gender: F ; scorad: 72,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-11
+GSE58558,GSM1413929,I-11 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 40 ; gender: F ; scorad: 72,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-11
+GSE58558,GSM1413930,I-11 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 40 ; gender: F ; scorad: 40,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-11
+GSE58558,GSM1413931,I-11 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 40 ; gender: F ; scorad: 40,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-11
+GSE58558,GSM1413932,I-11 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 40 ; gender: F ; scorad: 15,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-11
+GSE58558,GSM1413933,I-11 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 40 ; gender: F ; scorad: 15,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-11
+GSE58558,GSM1413934,I-13 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 56,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-13
+GSE58558,GSM1413935,I-13 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 56,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-13
+GSE58558,GSM1413936,I-13 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 16,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-13
+GSE58558,GSM1413937,I-13 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 16,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-13
+GSE58558,GSM1413938,I-13 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 6,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-13
+GSE58558,GSM1413939,I-13 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 59 ; gender: F ; scorad: 6,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-13
+GSE58558,GSM1413940,I-14 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 69 ; gender: M ; scorad: 61,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-14
+GSE58558,GSM1413941,I-14 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 69 ; gender: M ; scorad: 61,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-14
+GSE58558,GSM1413942,I-14 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 69 ; gender: M ; scorad: NA,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-14
+GSE58558,GSM1413943,I-14 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 69 ; gender: M ; scorad: NA,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-14
+GSE58558,GSM1413944,I-16 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 36 ; gender: F ; scorad: 65,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-16
+GSE58558,GSM1413945,I-16 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 36 ; gender: F ; scorad: 65,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-16
+GSE58558,GSM1413946,I-16 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 36 ; gender: F ; scorad: 26,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-16
+GSE58558,GSM1413947,I-16 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 36 ; gender: F ; scorad: 26,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-16
+GSE58558,GSM1413948,I-18 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 42 ; gender: M ; scorad: 53,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,I-18
+GSE58558,GSM1413949,I-18 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 42 ; gender: M ; scorad: 53,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,I-18
+GSE58558,GSM1413950,I-18 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 42 ; gender: M ; scorad: 34,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-18
+GSE58558,GSM1413951,I-18 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 42 ; gender: M ; scorad: 34,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),I-18
+GSE58558,GSM1413952,I-18 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 42 ; gender: M ; scorad: 10,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-18
+GSE58558,GSM1413953,I-18 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 42 ; gender: M ; scorad: 10,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-18
+GSE58558,GSM1413954,I-16 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 36 ; gender: F ; scorad: 18,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-16
+GSE58558,GSM1413955,I-16 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 36 ; gender: F ; scorad: 18,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-16
+GSE58558,GSM1413956,I-14 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 69 ; gender: M ; scorad: 20,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-14
+GSE58558,GSM1413957,I-14 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 69 ; gender: M ; scorad: 20,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-14
+GSE58558,GSM1413958,I-6 4,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 50 ; gender: F ; scorad: 7,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-6
+GSE58558,GSM1413959,I-6 5,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 50 ; gender: F ; scorad: 7,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),I-6
+GSE58558,GSM1413960,RU-1 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 84.5,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,RU-1
+GSE58558,GSM1413961,RU-1 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 84.5,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,RU-1
+GSE58558,GSM1413962,RU-1 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 64.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-1
+GSE58558,GSM1413963,RU-1 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 64.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-1
+GSE58558,GSM1413964,RU-1 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 27,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-1
+GSE58558,GSM1413965,RU-1 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 27,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-1
+GSE58558,GSM1413966,RU-10 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 33 ; gender: M ; scorad: 66,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,RU-10
+GSE58558,GSM1413967,RU-10 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 33 ; gender: M ; scorad: 66,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,RU-10
+GSE58558,GSM1413968,RU-10 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 33 ; gender: M ; scorad: 5.9,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-10
+GSE58558,GSM1413969,RU-10 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 33 ; gender: M ; scorad: 5.9,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-10
+GSE58558,GSM1413970,RU-10 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 33 ; gender: M ; scorad: 0,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-10
+GSE58558,GSM1413971,RU-10 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 33 ; gender: M ; scorad: 0,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-10
+GSE58558,GSM1413972,RU-3 1,skin,time: day 1 ; lesions: non lesional ; responder: nonresponder ; age: 18 ; gender: M ; scorad: 73.5,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,RU-3
+GSE58558,GSM1413973,RU-3 2,skin,time: day 1 ; lesions: lesional ; responder: nonresponder ; age: 18 ; gender: M ; scorad: 73.5,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,RU-3
+GSE58558,GSM1413974,RU-3 3,skin,time: week 2 ; lesions: non lesional ; responder: nonresponder ; age: 18 ; gender: M ; scorad: 44.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-3
+GSE58558,GSM1413975,RU-3 4,skin,time: week 2 ; lesions: lesional ; responder: nonresponder ; age: 18 ; gender: M ; scorad: 44.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-3
+GSE58558,GSM1413976,RU-3 5,skin,time: week 12 ; lesions: non lesional ; responder: nonresponder ; age: 18 ; gender: M ; scorad: 37,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-3
+GSE58558,GSM1413977,RU-3 6,skin,time: week 12 ; lesions: lesional ; responder: nonresponder ; age: 18 ; gender: M ; scorad: 37,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-3
+GSE58558,GSM1413978,RU-4 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 74.5,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,RU-4
+GSE58558,GSM1413979,RU-4 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 74.5,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,RU-4
+GSE58558,GSM1413980,RU-4 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 20,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-4
+GSE58558,GSM1413981,RU-4 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 20,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-4
+GSE58558,GSM1413982,RU-4 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 16,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-4
+GSE58558,GSM1413983,RU-4 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 16,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-4
+GSE58558,GSM1413984,RU-5 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: M ; scorad: 97,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,RU-5
+GSE58558,GSM1413985,RU-5 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 59 ; gender: M ; scorad: 97,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,RU-5
+GSE58558,GSM1413986,RU-5 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: M ; scorad: 46.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-5
+GSE58558,GSM1413987,RU-5 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 59 ; gender: M ; scorad: 46.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-5
+GSE58558,GSM1413988,RU-5 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 59 ; gender: M ; scorad: 39.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-5
+GSE58558,GSM1413989,RU-5 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 59 ; gender: M ; scorad: 39.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-5
+GSE58558,GSM1413990,RU-6 1,skin,time: day 1 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 54,EXCLUDE,AD_NL,CURATED: baseline (day 1) non-lesional,RU-6
+GSE58558,GSM1413991,RU-6 2,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 54,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,RU-6
+GSE58558,GSM1413992,RU-6 3,skin,time: week 2 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 43.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-6
+GSE58558,GSM1413993,RU-6 4,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 43.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-6
+GSE58558,GSM1413994,RU-6 5,skin,time: week 12 ; lesions: non lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 25.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-6
+GSE58558,GSM1413995,RU-6 6,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 32 ; gender: M ; scorad: 25.5,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-6
+GSE58558,GSM1413996,RU-7 1,skin,time: day 1 ; lesions: lesional ; responder: responder ; age: 63 ; gender: M ; scorad: 98,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,RU-7
+GSE58558,GSM1413997,RU-7 2,skin,time: week 2 ; lesions: lesional ; responder: responder ; age: 63 ; gender: M ; scorad: 58,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-7
+GSE58558,GSM1413998,RU-7 3,skin,time: week 12 ; lesions: lesional ; responder: responder ; age: 63 ; gender: M ; scorad: 16.1,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-7
+GSE58558,GSM1413999,RU-8 1,skin,time: day 1 ; lesions: lesional ; responder: nonresponder ; age: 34 ; gender: M ; scorad: 76,EXCLUDE,AD_L,CURATED: baseline (day 1) lesional,RU-8
+GSE58558,GSM1414000,RU-8 2,skin,time: week 2 ; lesions: non lesional ; responder: nonresponder ; age: 34 ; gender: M ; scorad: 76,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-8
+GSE58558,GSM1414001,RU-8 3,skin,time: week 2 ; lesions: lesional ; responder: nonresponder ; age: 34 ; gender: M ; scorad: 76,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 2),RU-8
+GSE58558,GSM1414002,RU-8 4,skin,time: week 12 ; lesions: non lesional ; responder: nonresponder ; age: 34 ; gender: M ; scorad: 59,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-8
+GSE58558,GSM1414003,RU-8 5,skin,time: week 12 ; lesions: lesional ; responder: nonresponder ; age: 34 ; gender: M ; scorad: 59,EXCLUDE,EXCLUDE,CURATED: on-treatment sample (time: week 12),RU-8
+GSE59294,GSM1432943,Patient 1B Non-Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: NL skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 1B,AD_NL,AD_NL,CURATED: pre-treatment; title and tissue field agree,1B
+GSE59294,GSM1432944,Patient 1B Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 1B,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,1B
+GSE59294,GSM1432945,Patient 1B Lesional Tissue Post-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Post ; patient: 1B,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),1B
+GSE59294,GSM1432946,Patient 1B Non-Lesional Tissue Post-Treatment B,human skin biopsy,tissue: NL skin ; treatment: B Dupilumab 150 mg ; time: Post ; patient: 1B,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),1B
+GSE59294,GSM1432947,Patient 2B Non-Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 2B,AD_NL,EXCLUDE,CURATED: title and 'tissue' field disagree (lesional vs non-lesional),2B
+GSE59294,GSM1432948,Patient 2B Lesional Tissue Post-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Post ; patient: 2B,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),2B
+GSE59294,GSM1432949,Patient 3B Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 3B,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,3B
+GSE59294,GSM1432950,Patient 3B Lesional Tissue Post-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Post ; patient: 3B,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),3B
+GSE59294,GSM1432951,Patient 4B Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 4B,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,4B
+GSE59294,GSM1432952,Patient 4B Non-Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: NL skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 4B,AD_NL,AD_NL,CURATED: pre-treatment; title and tissue field agree,4B
+GSE59294,GSM1432953,Patient 4B Lesional Tissue Post-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Post ; patient: 4B,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),4B
+GSE59294,GSM1432954,Patient 5B Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 5B,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,5B
+GSE59294,GSM1432955,Patient 5B Lesional Tissue Post-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Post ; patient: 5B,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),5B
+GSE59294,GSM1432956,Patient 5B Non-Lesional Tissue Post-Treatment B,human skin biopsy,tissue: NL skin ; treatment: B Dupilumab 150 mg ; time: Post ; patient: 5B,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),5B
+GSE59294,GSM1432957,Patient 5B Non-Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: NL skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 5B,AD_NL,AD_NL,CURATED: pre-treatment; title and tissue field agree,5B
+GSE59294,GSM1432958,Patient 6B Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 6B,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,6B
+GSE59294,GSM1432959,Patient 6B Lesional Tissue Post-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Post ; patient: 6B,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),6B
+GSE59294,GSM1432960,Patient 7B Lesional Tissue Pre-Treatment B,human skin biopsy,tissue: LS skin ; treatment: B Dupilumab 150 mg ; time: Pre ; patient: 7B,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,7B
+GSE59294,GSM1432961,Patient 8C Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 8C,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,8C
+GSE59294,GSM1432962,Patient 9C Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 9C,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,9C
+GSE59294,GSM1432963,Patient 9C Lesional Tissue Post-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Post ; patient: 9C,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),9C
+GSE59294,GSM1432964,Patient 9C Non-Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: NL skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 9C,AD_NL,AD_NL,CURATED: pre-treatment; title and tissue field agree,9C
+GSE59294,GSM1432965,Patient 9C Non-Lesional Tissue Post-Treatment C,human skin biopsy,tissue: NL skin ; treatment: C Dupilumab 300 mg ; time: Post ; patient: 9C,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),9C
+GSE59294,GSM1432966,Patient 10C Lesional Tissue Post-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Post ; patient: 10C,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),10C
+GSE59294,GSM1432967,Patient 11C Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 11C,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,11C
+GSE59294,GSM1432968,Patient 11C Non-Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: NL skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 11C,AD_NL,AD_NL,CURATED: pre-treatment; title and tissue field agree,11C
+GSE59294,GSM1432969,Patient 12C Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 12C,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,12C
+GSE59294,GSM1432970,Patient 13C Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 13C,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,13C
+GSE59294,GSM1432971,Patient 13C Lesional Tissue Post-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Post ; patient: 13C,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),13C
+GSE59294,GSM1432972,Patient 13C Non-Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: NL skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 13C,AD_NL,AD_NL,CURATED: pre-treatment; title and tissue field agree,13C
+GSE59294,GSM1432973,Patient 13C Non-Lesional Tissue Post-Treatment C,human skin biopsy,tissue: NL skin ; treatment: C Dupilumab 300 mg ; time: Post ; patient: 13C,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),13C
+GSE59294,GSM1432974,Patient 14C Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 14C,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,14C
+GSE59294,GSM1432975,Patient 14C Lesional Tissue Post-Treatment C,human skin biopsy,tissue: LS skin ; treatment: C Dupilumab 300 mg ; time: Post ; patient: 14C,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),14C
+GSE59294,GSM1432976,Patient 14C Non-Lesional Tissue Pre-Treatment C,human skin biopsy,tissue: NL skin ; treatment: C Dupilumab 300 mg ; time: Pre ; patient: 14C,AD_NL,AD_NL,CURATED: pre-treatment; title and tissue field agree,14C
+GSE59294,GSM1432977,Patient 14C Non-Lesional Tissue Post-Treatment C,human skin biopsy,tissue: NL skin ; treatment: C Dupilumab 300 mg ; time: Post ; patient: 14C,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),14C
+GSE59294,GSM1432978,Patient 15D Lesional Tissue Pre-Treatment D,human skin biopsy,tissue: LS skin ; treatment: D Placebo ; time: Pre ; patient: 15D,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,15D
+GSE59294,GSM1432979,Patient 16D Lesional Tissue Pre-Treatment D,human skin biopsy,tissue: LS skin ; treatment: D Placebo ; time: Pre ; patient: 16D,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,16D
+GSE59294,GSM1432980,Patient 17D Lesional Tissue Post-Treatment D,human skin biopsy,tissue: LS skin ; treatment: D Placebo ; time: Post ; patient: 17D,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),17D
+GSE59294,GSM1432981,Patient 18D Lesional Tissue Pre-Treatment D,human skin biopsy,tissue: LS skin ; treatment: D Placebo ; time: Pre ; patient: 18D,AD_L,AD_L,CURATED: pre-treatment; title and tissue field agree,18D
+GSE59294,GSM1432982,Patient 18D Lesional Tissue Post-Treatment D,human skin biopsy,tissue: LS skin ; treatment: D Placebo ; time: Post ; patient: 18D,EXCLUDE,EXCLUDE,CURATED: post-treatment sample (time: post),18D
+GSE140227,GSM4156922,AD pt1 lesional,skin,tissue: skin ; type: lesional ; disease state: atopic dermatitis,AD_L,AD_L,lesional/AD keyword,1
+GSE140227,GSM4156923,AD pt1 nonlesional,skin,tissue: skin ; type: nonlesional ; disease state: atopic dermatitis,AD_NL,AD_NL,non-lesional keyword,1
+GSE140227,GSM4156924,AD pt2 lesional,skin,tissue: skin ; type: lesional ; disease state: atopic dermatitis,AD_L,AD_L,lesional/AD keyword,2
+GSE140227,GSM4156925,AD pt2 nonlesional,skin,tissue: skin ; type: nonlesional ; disease state: atopic dermatitis,AD_NL,AD_NL,non-lesional keyword,2
+GSE140227,GSM4156926,AD pt3 lesional,skin,tissue: skin ; type: lesional ; disease state: atopic dermatitis,AD_L,AD_L,lesional/AD keyword,3
+GSE140227,GSM4156927,AD pt3 nonlesional,skin,tissue: skin ; type: nonlesional ; disease state: atopic dermatitis,AD_NL,AD_NL,non-lesional keyword,3
+GSE140227,GSM4156928,AD pt4 lesional,skin,tissue: skin ; type: lesional ; disease state: atopic dermatitis,AD_L,AD_L,lesional/AD keyword,4
+GSE140227,GSM4156929,AD pt4 nonlesional,skin,tissue: skin ; type: nonlesional ; disease state: atopic dermatitis,AD_NL,AD_NL,non-lesional keyword,4
+GSE140227,GSM4156930,AD pt5 lesional,skin,tissue: skin ; type: lesional ; disease state: atopic dermatitis,AD_L,AD_L,lesional/AD keyword,5
+GSE140227,GSM4156931,AD pt5 nonlesional,skin,tissue: skin ; type: nonlesional ; disease state: atopic dermatitis,AD_NL,AD_NL,non-lesional keyword,5
+GSE140227,GSM4156932,AD pt6 lesional,skin,tissue: skin ; type: lesional ; disease state: atopic dermatitis,AD_L,AD_L,lesional/AD keyword,6
+GSE140227,GSM4156933,AD pt6 nonlesional,skin,tissue: skin ; type: nonlesional ; disease state: atopic dermatitis,AD_NL,AD_NL,non-lesional keyword,6
+GSE157194,GSM4758555,Patient_1_AL_m0,m0_AL,patient id: Patient_1 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",1
+GSE157194,GSM4758556,Patient_1_AN_m0,m0_AN,patient id: Patient_1 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",1
+GSE157194,GSM4758557,Patient_2_AN_m0,m0_AN,patient id: Patient_2 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",2
+GSE157194,GSM4758558,Patient_2_AL_m0,m0_AL,patient id: Patient_2 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",2
+GSE157194,GSM4758559,Patient_3_AN_m0,m0_AN,patient id: Patient_3 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",3
+GSE157194,GSM4758560,Patient_3_AL_m0,m0_AL,patient id: Patient_3 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",3
+GSE157194,GSM4758561,Patient_4_AL_m0,m0_AL,patient id: Patient_4 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",4
+GSE157194,GSM4758562,Patient_4_AN_m0,m0_AN,patient id: Patient_4 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",4
+GSE157194,GSM4758563,Patient_5_AL_m0,m0_AL,patient id: Patient_5 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",5
+GSE157194,GSM4758564,Patient_5_AN_m0,m0_AN,patient id: Patient_5 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",5
+GSE157194,GSM4758565,Patient_6_AL_m0,m0_AL,patient id: Patient_6 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",6
+GSE157194,GSM4758566,Patient_6_AN_m0,m0_AN,patient id: Patient_6 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",6
+GSE157194,GSM4758567,Patient_7_AL_m0,m0_AL,patient id: Patient_7 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",7
+GSE157194,GSM4758568,Patient_7_AN_m0,m0_AN,patient id: Patient_7 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",7
+GSE157194,GSM4758569,Patient_8_AL_m0,m0_AL,patient id: Patient_8 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",8
+GSE157194,GSM4758570,Patient_8_AN_m0,m0_AN,patient id: Patient_8 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",8
+GSE157194,GSM4758571,Patient_9_AN_m0,m0_AN,patient id: Patient_9 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",9
+GSE157194,GSM4758572,Patient_9_AL_m0,m0_AL,patient id: Patient_9 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",9
+GSE157194,GSM4758573,Patient_10_AN_m0,m0_AN,patient id: Patient_10 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",10
+GSE157194,GSM4758574,Patient_10_AL_m0,m0_AL,patient id: Patient_10 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",10
+GSE157194,GSM4758575,Patient_11_AL_m0,m0_AL,patient id: Patient_11 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",11
+GSE157194,GSM4758576,Patient_11_AN_m0,m0_AN,patient id: Patient_11 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",11
+GSE157194,GSM4758577,Patient_12_AN_m0,m0_AN,patient id: Patient_12 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",12
+GSE157194,GSM4758578,Patient_12_AL_m0,m0_AL,patient id: Patient_12 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",12
+GSE157194,GSM4758579,Patient_13_AL_m0,m0_AL,patient id: Patient_13 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",13
+GSE157194,GSM4758580,Patient_13_AN_m0,m0_AN,patient id: Patient_13 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",13
+GSE157194,GSM4758581,Patient_14_AL_m0,m0_AL,patient id: Patient_14 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",14
+GSE157194,GSM4758582,Patient_14_AN_m0,m0_AN,patient id: Patient_14 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",14
+GSE157194,GSM4758583,Patient_15_AN_m0,m0_AN,patient id: Patient_15 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",15
+GSE157194,GSM4758584,Patient_15_AL_m0,m0_AL,patient id: Patient_15 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",15
+GSE157194,GSM4758585,Patient_16_AL_m0,m0_AL,patient id: Patient_16 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",16
+GSE157194,GSM4758586,Patient_16_AN_m0,m0_AN,patient id: Patient_16 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",16
+GSE157194,GSM4758587,Patient_17_AL_m0,m0_AL,patient id: Patient_17 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",17
+GSE157194,GSM4758588,Patient_17_AN_m0,m0_AN,patient id: Patient_17 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",17
+GSE157194,GSM4758589,Patient_18_AN_m0,m0_AN,patient id: Patient_18 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",18
+GSE157194,GSM4758590,Patient_18_AL_m0,m0_AL,patient id: Patient_18 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",18
+GSE157194,GSM4758591,Patient_19_AL_m0,m0_AL,patient id: Patient_19 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",19
+GSE157194,GSM4758592,Patient_19_AN_m0,m0_AN,patient id: Patient_19 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",19
+GSE157194,GSM4758593,Patient_20_AN_m0,m0_AN,patient id: Patient_20 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",20
+GSE157194,GSM4758594,Patient_20_AL_m0,m0_AL,patient id: Patient_20 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",20
+GSE157194,GSM4758595,Patient_21_AN_m0,m0_AN,patient id: Patient_21 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",21
+GSE157194,GSM4758596,Patient_21_AL_m0,m0_AL,patient id: Patient_21 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",21
+GSE157194,GSM4758597,Patient_22_AL_m0,m0_AL,patient id: Patient_22 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",22
+GSE157194,GSM4758598,Patient_22_AN_m0,m0_AN,patient id: Patient_22 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",22
+GSE157194,GSM4758599,Patient_23_AL_m0,m0_AL,patient id: Patient_23 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",23
+GSE157194,GSM4758600,Patient_23_AN_m0,m0_AN,patient id: Patient_23 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",23
+GSE157194,GSM4758601,Patient_24_AN_m0,m0_AN,patient id: Patient_24 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",24
+GSE157194,GSM4758602,Patient_24_AL_m0,m0_AL,patient id: Patient_24 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",24
+GSE157194,GSM4758603,Patient_25_AN_m0,m0_AN,patient id: Patient_25 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",25
+GSE157194,GSM4758604,Patient_25_AL_m0,m0_AL,patient id: Patient_25 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",25
+GSE157194,GSM4758605,Patient_26_AL_m0,m0_AL,patient id: Patient_26 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",26
+GSE157194,GSM4758606,Patient_26_AN_m0,m0_AN,patient id: Patient_26 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",26
+GSE157194,GSM4758607,Patient_27_AN_m0,m0_AN,patient id: Patient_27 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",27
+GSE157194,GSM4758608,Patient_27_AL_m0,m0_AL,patient id: Patient_27 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",27
+GSE157194,GSM4758609,Patient_28_AL_m0,m0_AL,patient id: Patient_28 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",28
+GSE157194,GSM4758610,Patient_28_AN_m0,m0_AN,patient id: Patient_28 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",28
+GSE157194,GSM4758611,Patient_29_AL_m0,m0_AL,patient id: Patient_29 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",29
+GSE157194,GSM4758612,Patient_29_AN_m0,m0_AN,patient id: Patient_29 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",29
+GSE157194,GSM4758613,Patient_30_AL_m0,m0_AL,patient id: Patient_30 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",30
+GSE157194,GSM4758614,Patient_30_AN_m0,m0_AN,patient id: Patient_30 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",30
+GSE157194,GSM4758615,Patient_31_AN_m0,m0_AN,patient id: Patient_31 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",31
+GSE157194,GSM4758616,Patient_31_AL_m0,m0_AL,patient id: Patient_31 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",31
+GSE157194,GSM4758617,Patient_32_AN_m0,m0_AN,patient id: Patient_32 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",32
+GSE157194,GSM4758618,Patient_32_AL_m0,m0_AL,patient id: Patient_32 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",32
+GSE157194,GSM4758619,Patient_33_AN_m0,m0_AN,patient id: Patient_33 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",33
+GSE157194,GSM4758620,Patient_33_AL_m0,m0_AL,patient id: Patient_33 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",33
+GSE157194,GSM4758621,Patient_34_AN_m0,m0_AN,patient id: Patient_34 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",34
+GSE157194,GSM4758622,Patient_34_AL_m0,m0_AL,patient id: Patient_34 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",34
+GSE157194,GSM4758623,Patient_35_AL_m0,m0_AL,patient id: Patient_35 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",35
+GSE157194,GSM4758624,Patient_35_AN_m0,m0_AN,patient id: Patient_35 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",35
+GSE157194,GSM4758625,Patient_36_AL_m0,m0_AL,patient id: Patient_36 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",36
+GSE157194,GSM4758626,Patient_36_AN_m0,m0_AN,patient id: Patient_36 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",36
+GSE157194,GSM4758627,Patient_37_AN_m0,m0_AN,patient id: Patient_37 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",37
+GSE157194,GSM4758628,Patient_37_AL_m0,m0_AL,patient id: Patient_37 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",37
+GSE157194,GSM4758629,Patient_38_AL_m0,m0_AL,patient id: Patient_38 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",38
+GSE157194,GSM4758630,Patient_38_AN_m0,m0_AN,patient id: Patient_38 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",38
+GSE157194,GSM4758631,Patient_39_AL_m0,m0_AL,patient id: Patient_39 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",39
+GSE157194,GSM4758632,Patient_40_AN_m0,m0_AN,patient id: Patient_40 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",40
+GSE157194,GSM4758633,Patient_40_AL_m0,m0_AL,patient id: Patient_40 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",40
+GSE157194,GSM4758634,Patient_41_AN_m0,m0_AN,patient id: Patient_41 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",41
+GSE157194,GSM4758635,Patient_41_AL_m0,m0_AL,patient id: Patient_41 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",41
+GSE157194,GSM4758636,Patient_42_AN_m0,m0_AN,patient id: Patient_42 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",42
+GSE157194,GSM4758637,Patient_42_AL_m0,m0_AL,patient id: Patient_42 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",42
+GSE157194,GSM4758638,Patient_43_AN_m0,m0_AN,patient id: Patient_43 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",43
+GSE157194,GSM4758639,Patient_43_AL_m0,m0_AL,patient id: Patient_43 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",43
+GSE157194,GSM4758640,Patient_44_AL_m0,m0_AL,patient id: Patient_44 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",44
+GSE157194,GSM4758641,Patient_44_AN_m0,m0_AN,patient id: Patient_44 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",44
+GSE157194,GSM4758642,Patient_45_AL_m0,m0_AL,patient id: Patient_45 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",45
+GSE157194,GSM4758643,Patient_45_AN_m0,m0_AN,patient id: Patient_45 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",45
+GSE157194,GSM4758644,Patient_46_AL_m0,m0_AL,patient id: Patient_46 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",46
+GSE157194,GSM4758645,Patient_47_AN_m0,m0_AN,patient id: Patient_47 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",47
+GSE157194,GSM4758646,Patient_47_AL_m0,m0_AL,patient id: Patient_47 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",47
+GSE157194,GSM4758647,Patient_48_AN_m0,m0_AN,patient id: Patient_48 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",48
+GSE157194,GSM4758648,Patient_48_AL_m0,m0_AL,patient id: Patient_48 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",48
+GSE157194,GSM4758649,Patient_49_AN_m0,m0_AN,patient id: Patient_49 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",49
+GSE157194,GSM4758650,Patient_49_AL_m0,m0_AL,patient id: Patient_49 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",49
+GSE157194,GSM4758651,Patient_50_AN_m0,m0_AN,patient id: Patient_50 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",50
+GSE157194,GSM4758652,Patient_50_AL_m0,m0_AL,patient id: Patient_50 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",50
+GSE157194,GSM4758653,Patient_51_AL_m0,m0_AL,patient id: Patient_51 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",51
+GSE157194,GSM4758654,Patient_51_AN_m0,m0_AN,patient id: Patient_51 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",51
+GSE157194,GSM4758655,Patient_52_AL_m0,m0_AL,patient id: Patient_52 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",52
+GSE157194,GSM4758656,Patient_52_AN_m0,m0_AN,patient id: Patient_52 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",52
+GSE157194,GSM4758657,Patient_53_AN_m0,m0_AN,patient id: Patient_53 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",53
+GSE157194,GSM4758658,Patient_53_AL_m0,m0_AL,patient id: Patient_53 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",53
+GSE157194,GSM4758659,Patient_54_AL_m0,m0_AL,patient id: Patient_54 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",54
+GSE157194,GSM4758660,Patient_55_AN_m0,m0_AN,patient id: Patient_55 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",55
+GSE157194,GSM4758661,Patient_55_AL_m0,m0_AL,patient id: Patient_55 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",55
+GSE157194,GSM4758662,Patient_56_AL_m0,m0_AL,patient id: Patient_56 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",56
+GSE157194,GSM4758663,Patient_56_AN_m0,m0_AN,patient id: Patient_56 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",56
+GSE157194,GSM4758664,Patient_57_AN_m0,m0_AN,patient id: Patient_57 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_NL,"CURATED: baseline m0, AN (non-lesional)",57
+GSE157194,GSM4758665,Patient_57_AL_m0,m0_AL,patient id: Patient_57 ; disease state: atopic dermatitis ; timepoint: baseline (m0) ; tissue: skin,AD_L,AD_L,"CURATED: baseline m0, AL (lesional)",57
+GSE157194,GSM4758666,Patient_1_AL_m3,dupilumab_m3_AL,patient id: Patient_1 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),1
+GSE157194,GSM4758667,Patient_1_AN_m3,dupilumab_m3_AN,patient id: Patient_1 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),1
+GSE157194,GSM4758668,Patient_3_AL_m3,dupilumab_m3_AL,patient id: Patient_3 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),3
+GSE157194,GSM4758669,Patient_3_AN_m3,dupilumab_m3_AN,patient id: Patient_3 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),3
+GSE157194,GSM4758670,Patient_4_AL_m3,cyclosporine_m3_AL,patient id: Patient_4 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),4
+GSE157194,GSM4758671,Patient_4_AN_m3,cyclosporine_m3_AN,patient id: Patient_4 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),4
+GSE157194,GSM4758672,Patient_8_AN_m3,cyclosporine_m3_AN,patient id: Patient_8 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),8
+GSE157194,GSM4758673,Patient_8_AL_m3,cyclosporine_m3_AL,patient id: Patient_8 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),8
+GSE157194,GSM4758674,Patient_9_AN_m3,dupilumab_m3_AN,patient id: Patient_9 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),9
+GSE157194,GSM4758675,Patient_9_AL_m3,dupilumab_m3_AL,patient id: Patient_9 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),9
+GSE157194,GSM4758676,Patient_11_AN_m3,dupilumab_m3_AN,patient id: Patient_11 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),11
+GSE157194,GSM4758677,Patient_11_AL_m3,dupilumab_m3_AL,patient id: Patient_11 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),11
+GSE157194,GSM4758678,Patient_21_AN_m3,cyclosporine_m3_AN,patient id: Patient_21 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),21
+GSE157194,GSM4758679,Patient_21_AL_m3,cyclosporine_m3_AL,patient id: Patient_21 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),21
+GSE157194,GSM4758680,Patient_23_AN_m3,cyclosporine_m3_AN,patient id: Patient_23 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),23
+GSE157194,GSM4758681,Patient_23_AL_m3,cyclosporine_m3_AL,patient id: Patient_23 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),23
+GSE157194,GSM4758682,Patient_24_AL_m3,cyclosporine_m3_AL,patient id: Patient_24 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),24
+GSE157194,GSM4758683,Patient_24_AN_m3,cyclosporine_m3_AN,patient id: Patient_24 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),24
+GSE157194,GSM4758684,Patient_26_AN_m3,cyclosporine_m3_AN,patient id: Patient_26 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),26
+GSE157194,GSM4758685,Patient_26_AL_m3,cyclosporine_m3_AL,patient id: Patient_26 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),26
+GSE157194,GSM4758686,Patient_28_AL_m3,dupilumab_m3_AL,patient id: Patient_28 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),28
+GSE157194,GSM4758687,Patient_28_AN_m3,dupilumab_m3_AN,patient id: Patient_28 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),28
+GSE157194,GSM4758688,Patient_30_AN_m3,dupilumab_m3_AN,patient id: Patient_30 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),30
+GSE157194,GSM4758689,Patient_30_AL_m3,dupilumab_m3_AL,patient id: Patient_30 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),30
+GSE157194,GSM4758690,Patient_32_AL_m3,cyclosporine_m3_AL,patient id: Patient_32 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),32
+GSE157194,GSM4758691,Patient_32_AN_m3,cyclosporine_m3_AN,patient id: Patient_32 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),32
+GSE157194,GSM4758692,Patient_34_AN_m3,dupilumab_m3_AN,patient id: Patient_34 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),34
+GSE157194,GSM4758693,Patient_34_AL_m3,dupilumab_m3_AL,patient id: Patient_34 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),34
+GSE157194,GSM4758694,Patient_7_AN_m3,dupilumab_m3_AN,patient id: Patient_7 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),7
+GSE157194,GSM4758695,Patient_7_AL_m3,dupilumab_m3_AL,patient id: Patient_7 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),7
+GSE157194,GSM4758696,Patient_12_AN_m3,dupilumab_m3_AN,patient id: Patient_12 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),12
+GSE157194,GSM4758697,Patient_12_AL_m3,dupilumab_m3_AL,patient id: Patient_12 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),12
+GSE157194,GSM4758698,Patient_13_AL_m3,dupilumab_m3_AL,patient id: Patient_13 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),13
+GSE157194,GSM4758699,Patient_13_AN_m3,dupilumab_m3_AN,patient id: Patient_13 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),13
+GSE157194,GSM4758700,Patient_15_AL_m3,dupilumab_m3_AL,patient id: Patient_15 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),15
+GSE157194,GSM4758701,Patient_15_AN_m3,dupilumab_m3_AN,patient id: Patient_15 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),15
+GSE157194,GSM4758702,Patient_16_AL_m3,dupilumab_m3_AL,patient id: Patient_16 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),16
+GSE157194,GSM4758703,Patient_16_AN_m3,dupilumab_m3_AN,patient id: Patient_16 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),16
+GSE157194,GSM4758704,Patient_36_AL_m3,dupilumab_m3_AL,patient id: Patient_36 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),36
+GSE157194,GSM4758705,Patient_38_AL_m3,dupilumab_m3_AL,patient id: Patient_38 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),38
+GSE157194,GSM4758706,Patient_39_AL_m3,dupilumab_m3_AL,patient id: Patient_39 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),39
+GSE157194,GSM4758707,Patient_39_AN_m3,dupilumab_m3_AN,patient id: Patient_39 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),39
+GSE157194,GSM4758708,Patient_40_AN_m3,dupilumab_m3_AN,patient id: Patient_40 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),40
+GSE157194,GSM4758709,Patient_40_AL_m3,dupilumab_m3_AL,patient id: Patient_40 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),40
+GSE157194,GSM4758710,Patient_41_AL_m3,dupilumab_m3_AL,patient id: Patient_41 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),41
+GSE157194,GSM4758711,Patient_41_AN_m3,dupilumab_m3_AN,patient id: Patient_41 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),41
+GSE157194,GSM4758712,Patient_42_AN_m3,dupilumab_m3_AN,patient id: Patient_42 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),42
+GSE157194,GSM4758713,Patient_42_AL_m3,dupilumab_m3_AL,patient id: Patient_42 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),42
+GSE157194,GSM4758714,Patient_44_AL_m3,dupilumab_m3_AL,patient id: Patient_44 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),44
+GSE157194,GSM4758715,Patient_44_AN_m3,dupilumab_m3_AN,patient id: Patient_44 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),44
+GSE157194,GSM4758716,Patient_46_AL_m3,dupilumab_m3_AL,patient id: Patient_46 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),46
+GSE157194,GSM4758717,Patient_46_AN_m3,dupilumab_m3_AN,patient id: Patient_46 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),46
+GSE157194,GSM4758718,Patient_48_AN_m3,dupilumab_m3_AN,patient id: Patient_48 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),48
+GSE157194,GSM4758719,Patient_48_AL_m3,dupilumab_m3_AL,patient id: Patient_48 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: dupilumab ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),48
+GSE157194,GSM4758720,Patient_54_AL_m3,cyclosporine_m3_AL,patient id: Patient_54 ; disease state: atopic dermatitis ; timepoint: 3 months post-treatment (m3) ; therapy: cyclosporine ; tissue: skin,EXCLUDE,EXCLUDE,CURATED: follow-up sample (3 months post-treatment (m3)),54
+GSE65832,GSM1607081,Sample0010_LS_L008_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 33,AD_L,AD_L,CURATED: title and tissue field agree,0010
+GSE65832,GSM1607082,Sample0010_NL_L008_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 33,AD_NL,AD_NL,CURATED: title and tissue field agree,0010
+GSE65832,GSM1607083,Sample0001_LS_L007_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 32,AD_L,AD_L,CURATED: title and tissue field agree,0001
+GSE65832,GSM1607084,Sample0001_NL_L007_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 32,AD_NL,AD_NL,CURATED: title and tissue field agree,0001
+GSE65832,GSM1607085,Sample0003_LS_L008_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 18,AD_L,AD_L,CURATED: title and tissue field agree,0003
+GSE65832,GSM1607086,Sample0003_NL_L008_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 18,AD_NL,AD_NL,CURATED: title and tissue field agree,0003
+GSE65832,GSM1607087,Sample0004_LS_L001_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 32,AD_L,AD_L,CURATED: title and tissue field agree,0004
+GSE65832,GSM1607088,Sample0004_NL_L001_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 32,AD_NL,AD_NL,CURATED: title and tissue field agree,0004
+GSE65832,GSM1607089,Sample0005_LS_L001_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 59,AD_L,AD_L,CURATED: title and tissue field agree,0005
+GSE65832,GSM1607090,Sample0005_NL_L001_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 59,AD_NL,AD_NL,CURATED: title and tissue field agree,0005
+GSE65832,GSM1607091,Sample0006_LS_L002_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 32,AD_L,AD_L,CURATED: title and tissue field agree,0006
+GSE65832,GSM1607092,Sample0006_NL_L002_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 32,AD_NL,AD_NL,CURATED: title and tissue field agree,0006
+GSE65832,GSM1607093,Sample0008_LS_L002_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 34,AD_L,AD_L,CURATED: title and tissue field agree,0008
+GSE65832,GSM1607094,Sample0008_NL_L002_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 34,AD_NL,AD_NL,CURATED: title and tissue field agree,0008
+GSE65832,GSM1607095,Sample0100_LS_L001_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 45,AD_L,AD_L,CURATED: title and tissue field agree,0100
+GSE65832,GSM1607096,Sample0100_NL_L001_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 45,AD_NL,AD_NL,CURATED: title and tissue field agree,0100
+GSE65832,GSM1607097,Sample0200_LS_L001_R1_001,lesional skin sample,tissue: lesional skin ; gender: F ; age: 47,AD_L,AD_L,CURATED: title and tissue field agree,0200
+GSE65832,GSM1607098,Sample0200_NL_L001_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: F ; age: 47,AD_NL,AD_NL,CURATED: title and tissue field agree,0200
+GSE65832,GSM1607099,Sample0300_LS_L002_R1_001,lesional skin sample,tissue: lesional skin ; gender: F ; age: 49,AD_L,AD_L,CURATED: title and tissue field agree,0300
+GSE65832,GSM1607100,Sample0300_NL_L002_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: F ; age: 49,AD_NL,AD_NL,CURATED: title and tissue field agree,0300
+GSE65832,GSM1607101,Sample0400_LS_L002_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 48,AD_L,AD_L,CURATED: title and tissue field agree,0400
+GSE65832,GSM1607102,Sample0400_NL_L002_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 48,AD_NL,AD_NL,CURATED: title and tissue field agree,0400
+GSE65832,GSM1607103,Sample0500_NL_L003_R1_001,lesional skin sample,tissue: lesional skin ; gender: F ; age: 59,AD_NL,EXCLUDE,CURATED: title and 'tissue' field disagree (lesional vs non-lesional),0500
+GSE65832,GSM1607104,Sample0500_LS_L003_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: F ; age: 59,AD_NL,EXCLUDE,CURATED: title and 'tissue' field disagree (lesional vs non-lesional),0500
+GSE65832,GSM1607105,Sample0600_LS_L003_R1_001,lesional skin sample,tissue: lesional skin ; gender: F ; age: 50,AD_L,AD_L,CURATED: title and tissue field agree,0600
+GSE65832,GSM1607106,Sample0600_NL_L003_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: F ; age: 50,AD_NL,AD_NL,CURATED: title and tissue field agree,0600
+GSE65832,GSM1607107,Sample0800_LS_L004_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 61,AD_L,AD_L,CURATED: title and tissue field agree,0800
+GSE65832,GSM1607108,Sample0800_NL_L004_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 61,AD_NL,AD_NL,CURATED: title and tissue field agree,0800
+GSE65832,GSM1607109,Sample1000_LS_L004_R1_001,lesional skin sample,tissue: lesional skin ; gender: F ; age: 67,AD_L,AD_L,CURATED: title and tissue field agree,1000
+GSE65832,GSM1607110,Sample1000_NL_L004_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: F ; age: 67,AD_NL,AD_NL,CURATED: title and tissue field agree,1000
+GSE65832,GSM1607111,Sample0011_LS_L005_R1_001,lesional skin sample,tissue: lesional skin ; gender: F ; age: 40,AD_L,AD_L,CURATED: title and tissue field agree,0011
+GSE65832,GSM1607112,Sample0011_NL_L005_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: F ; age: 40,AD_NL,AD_NL,CURATED: title and tissue field agree,0011
+GSE65832,GSM1607113,Sample0013_LS_L005_R1_001,lesional skin sample,tissue: lesional skin ; gender: F ; age: 59,AD_L,AD_L,CURATED: title and tissue field agree,0013
+GSE65832,GSM1607114,Sample0013_NL_L005_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: F ; age: 59,AD_NL,AD_NL,CURATED: title and tissue field agree,0013
+GSE65832,GSM1607115,Sample0014_LS_L006_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 69,AD_L,AD_L,CURATED: title and tissue field agree,0014
+GSE65832,GSM1607116,Sample0014_NL_L006_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 69,AD_NL,AD_NL,CURATED: title and tissue field agree,0014
+GSE65832,GSM1607117,Sample0016_LS_L006_R1_001,lesional skin sample,tissue: lesional skin ; gender: F ; age: 36,AD_L,AD_L,CURATED: title and tissue field agree,0016
+GSE65832,GSM1607118,Sample0016_NL_L006_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: F ; age: 36,AD_NL,AD_NL,CURATED: title and tissue field agree,0016
+GSE65832,GSM1607119,Sample0018_LS_L007_R1_001,lesional skin sample,tissue: lesional skin ; gender: M ; age: 42,AD_L,AD_L,CURATED: title and tissue field agree,0018
+GSE65832,GSM1607120,Sample0018_NL_L007_R1_001,non-lesional skin sample,tissue: non-lesional skin ; gender: M ; age: 42,AD_NL,AD_NL,CURATED: title and tissue field agree,0018
+GSE120721,GSM3409180,4_AD_LS_dermis_Hitokazu,4 AD LS dermis Hitokazu,patient id: 4 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: dermis,AD_L,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),4
+GSE120721,GSM3409181,4_AD_LS_epidermis_Hitokazu,4 AD LS epidermis Hitokazu,patient id: 4 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: epidermis,AD_L,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),4
+GSE120721,GSM3409182,4_AD_LS_whole_tissue_Hitokazu,4 AD LS whole tissue Hitokazu,patient id: 4 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: whole_tissue,AD_L,AD_L,CURATED: AD LS whole tissue,4
+GSE120721,GSM3409183,4_AD_NL_dermis_Hitokazu,4 AD NL dermis Hitokazu,patient id: 4 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: dermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),4
+GSE120721,GSM3409184,4_AD_NL_epidermis_Hitokazu,4 AD NL epidermis Hitokazu,patient id: 4 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: epidermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),4
+GSE120721,GSM3409185,4_AD_NL_whole_tissue_Hitokazu,4 AD NL whole tissue Hitokazu,patient id: 4 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: whole_tissue,AD_NL,AD_NL,CURATED: AD NL whole tissue,4
+GSE120721,GSM3409186,5_AD_LS_dermis_Hitokazu,5 AD LS dermis Hitokazu,patient id: 5 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: dermis,AD_L,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),5
+GSE120721,GSM3409187,5_AD_LS_epidermis_Hitokazu,5 AD LS epidermis Hitokazu,patient id: 5 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: epidermis,AD_L,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),5
+GSE120721,GSM3409188,5_AD_LS_whole_tissue_Hitokazu,5 AD LS whole tissue Hitokazu,patient id: 5 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: whole_tissue,AD_L,AD_L,CURATED: AD LS whole tissue,5
+GSE120721,GSM3409189,5_AD_NL_dermis_Hitokazu,5 AD NL dermis Hitokazu,patient id: 5 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: dermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),5
+GSE120721,GSM3409190,5_AD_NL_epidermis_Hitokazu,5 AD NL epidermis Hitokazu,patient id: 5 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: epidermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),5
+GSE120721,GSM3409191,5_AD_NL_whole_tissue_Hitokazu,5 AD NL whole tissue Hitokazu,patient id: 5 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: whole_tissue,AD_NL,AD_NL,CURATED: AD NL whole tissue,5
+GSE120721,GSM3409192,6_AD_LS_dermis_Hitokazu,6 AD LS dermis Hitokazu,patient id: 6 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: dermis,AD_L,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),6
+GSE120721,GSM3409193,6_AD_LS_epidermis_Hitokazu,6 AD LS epidermis Hitokazu,patient id: 6 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: epidermis,AD_L,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),6
+GSE120721,GSM3409194,6_AD_LS_whole_tissue_Hitokazu,6 AD LS whole tissue Hitokazu,patient id: 6 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: whole_tissue,AD_L,AD_L,CURATED: AD LS whole tissue,6
+GSE120721,GSM3409195,6_AD_NL_dermis_Hitokazu,6 AD NL dermis Hitokazu,patient id: 6 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: dermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),6
+GSE120721,GSM3409196,6_AD_NL_epidermis_Hitokazu,6 AD NL epidermis Hitokazu,patient id: 6 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: epidermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),6
+GSE120721,GSM3409197,6_AD_NL_whole_tissue_Hitokazu,6 AD NL whole tissue Hitokazu,patient id: 6 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: whole_tissue,AD_NL,AD_NL,CURATED: AD NL whole tissue,6
+GSE120721,GSM3409198,8_AD_LS_dermis_Hitokazu,8 AD LS dermis Hitokazu,patient id: 8 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: dermis,AD_L,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),8
+GSE120721,GSM3409199,8_AD_LS_epidermis_Hitokazu,8 AD LS epidermis Hitokazu,patient id: 8 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: epidermis,AD_L,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),8
+GSE120721,GSM3409200,8_AD_LS_whole_tissue_Hitokazu,8 AD LS whole tissue Hitokazu,patient id: 8 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: whole_tissue,AD_L,AD_L,CURATED: AD LS whole tissue,8
+GSE120721,GSM3409201,8_AD_NL_dermis_Hitokazu,8 AD NL dermis Hitokazu,patient id: 8 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: dermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),8
+GSE120721,GSM3409202,8_AD_NL_epidermis_Hitokazu,8 AD NL epidermis Hitokazu,patient id: 8 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: epidermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),8
+GSE120721,GSM3409203,8_AD_NL_whole_tissue_Hitokazu,8 AD NL whole tissue Hitokazu,patient id: 8 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: whole_tissue,AD_NL,AD_NL,CURATED: AD NL whole tissue,8
+GSE120721,GSM3409204,9_AD_LS_dermis_Hitokazu,9 AD LS dermis Hitokazu,patient id: 9 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: dermis,AD_L,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),9
+GSE120721,GSM3409205,9_AD_LS_epidermis_Hitokazu,9 AD LS epidermis Hitokazu,patient id: 9 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: epidermis,AD_L,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),9
+GSE120721,GSM3409206,9_AD_LS_whole_tissue_Hitokazu,9 AD LS whole tissue Hitokazu,patient id: 9 ; method: LCM ; diagnosis: AD ; tissue: LS ; region: whole_tissue,AD_L,AD_L,CURATED: AD LS whole tissue,9
+GSE120721,GSM3409207,9_AD_NL_dermis_Hitokazu,9 AD NL dermis Hitokazu,patient id: 9 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: dermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),9
+GSE120721,GSM3409208,9_AD_NL_epidermis_Hitokazu,9 AD NL epidermis Hitokazu,patient id: 9 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: epidermis,AD_NL,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),9
+GSE120721,GSM3409209,9_AD_NL_whole_tissue_Hitokazu,9 AD NL whole tissue Hitokazu,patient id: 9 ; method: LCM ; diagnosis: AD ; tissue: NL ; region: whole_tissue,AD_NL,AD_NL,CURATED: AD NL whole tissue,9
+GSE120721,GSM3409210,3_Normal_NN_dermis_Hiroshi,3 Normal NN dermis Hiroshi,patient id: 3 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: dermis,N,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409211,10_Normal_NN_whole_tissue_Hiroshi,10 Normal NN whole tissue Hiroshi,patient id: 10 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: whole_tissue,N,N,CURATED: Normal NN whole tissue,
+GSE120721,GSM3409212,20_Normal_NN_epidermis_Hiroshi,20 Normal NN epidermis Hiroshi,patient id: 20 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409213,22_Normal_NN_whole_tissue_Hiroshi,22 Normal NN whole tissue Hiroshi,patient id: 22 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: whole_tissue,N,N,CURATED: Normal NN whole tissue,
+GSE120721,GSM3409214,25_Normal_NN_dermis_Hiroshi,25 Normal NN dermis Hiroshi,patient id: 25 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: dermis,N,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409215,28_Normal_NN_epidermis_Hiroshi,28 Normal NN epidermis Hiroshi,patient id: 28 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409216,37_Normal_NN_whole_tissue_Hiroshi,37 Normal NN whole tissue Hiroshi,patient id: 37 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: whole_tissue,N,N,CURATED: Normal NN whole tissue,
+GSE120721,GSM3409217,40_Normal_NN_epidermis_Hiroshi,40 Normal NN epidermis Hiroshi,patient id: 40 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409218,44_Normal_NN_epidermis_Hiroshi,44 Normal NN epidermis Hiroshi,patient id: 44 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409219,46_Normal_NN_epidermis_Hiroshi,46 Normal NN epidermis Hiroshi,patient id: 46 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409220,52_Normal_NN_epidermis_Hiroshi,52 Normal NN epidermis Hiroshi,patient id: 52 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409221,53_Normal_NN_whole_tissue_Hiroshi,53 Normal NN whole tissue Hiroshi,patient id: 53 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: whole_tissue,N,N,CURATED: Normal NN whole tissue,
+GSE120721,GSM3409222,57_Normal_NN_dermis_Hiroshi,57 Normal NN dermis Hiroshi,patient id: 57 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: dermis,N,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409223,60_Normal_NN_whole_tissue_Hiroshi,60 Normal NN whole tissue Hiroshi,patient id: 60 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: whole_tissue,N,N,CURATED: Normal NN whole tissue,
+GSE120721,GSM3409224,61_Normal_NN_dermis_Hiroshi,61 Normal NN dermis Hiroshi,patient id: 61 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: dermis,N,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409225,68_Normal_NN_epidermis_Hiroshi,68 Normal NN epidermis Hiroshi,patient id: 68 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409226,75_Normal_NN_epidermis_Hiroshi,75 Normal NN epidermis Hiroshi,patient id: 75 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409227,76_Normal_NN_dermis_Hiroshi,76 Normal NN dermis Hiroshi,patient id: 76 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: dermis,N,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409228,84_Normal_NN_epidermis_Hiroshi,84 Normal NN epidermis Hiroshi,patient id: 84 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409229,89_Normal_NN_dermis_Hiroshi,89 Normal NN dermis Hiroshi,patient id: 89 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: dermis,N,EXCLUDE,CURATED: LCM compartment 'dermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409230,98_Normal_NN_epidermis_Hiroshi,98 Normal NN epidermis Hiroshi,patient id: 98 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: epidermis,N,EXCLUDE,CURATED: LCM compartment 'epidermis' (only whole tissue used; avoids pseudo-replication),
+GSE120721,GSM3409231,100_Normal_NN_whole_tissue_Hiroshi,100 Normal NN whole tissue Hiroshi,patient id: 100 ; method: LCM ; diagnosis: Normal ; tissue: NN ; region: whole_tissue,N,N,CURATED: Normal NN whole tissue,
+GSE39278,GSM959867,Skin_NonlesionalAD_1,"Skin, nonlesional atopic dermatitis",gender: female-spayed ; age (years): 3 ; breed: English Setter ; disease severity: 51 ; biopsy site: scapula ; medications: Cephalexin 750mg BID,C_NL,C_NL,CURATED: non-lesional AD skin,AD1
+GSE39278,GSM959868,Skin_NonlesionalAD_2,"Skin, nonlesional atopic dermatitis",gender: female-spayed ; age (years): 4 ; breed: Pug ; disease severity: 7 (p) ; biopsy site: scapula ; medications: Marbofloxacin 55mg SID,C_NL,C_NL,CURATED: non-lesional AD skin,AD2
+GSE39278,GSM959869,Skin_NonlesionalAD_3,"Skin, nonlesional atopic dermatitis",gender: female-spayed ; age (years): 2 ; breed: German Shepherd ; disease severity: 30 ; biopsy site: axillary region ; medications: Cephalexin 750mg BID,C_NL,C_NL,CURATED: non-lesional AD skin,AD3
+GSE39278,GSM959870,Skin_NonlesionalAD_4,"Skin, nonlesional atopic dermatitis",gender: male-neutered ; age (years): 7 ; breed: Soft Coat Wheat Terrier ; disease severity: 21 ; biopsy site: lumbar region ; medications: none,C_NL,C_NL,CURATED: non-lesional AD skin,AD4
+GSE39278,GSM959871,Skin_NonlesionalAD_5,"Skin, nonlesional atopic dermatitis",gender: male-neutered ; age (years): 2 ; breed: Shih tzu ; disease severity: 24 ; biopsy site: lateral chest ; medications: Simplicef 50mg SID; antihistamine,C_NL,C_NL,CURATED: non-lesional AD skin,AD5
+GSE39278,GSM959872,Skin_NonlesionalAD_6,"Skin, nonlesional atopic dermatitis",gender: male-neutered ; age (years): 1 ; breed: Labrador Retriever ; disease severity: 23 ; biopsy site: commissure of the mouth ; medications: none,C_NL,C_NL,CURATED: non-lesional AD skin,AD6
+GSE39278,GSM959873,Skin_NonlesionalAD_7,"Skin, nonlesional atopic dermatitis",gender: female-spayed ; age (years): 7 ; breed: Labrador Retriever ; disease severity: 30 ; biopsy site: para-lumbar region ; medications: none,C_NL,C_NL,CURATED: non-lesional AD skin,AD7
+GSE39278,GSM959874,Skin_NonlesionalAD_8,"Skin, nonlesional atopic dermatitis",gender: male-neutered ; age (years): 6 ; breed: American Staffordshire Terrier ; disease severity: 63 ; biopsy site: flank region ; medications: none,C_NL,C_NL,CURATED: non-lesional AD skin,AD8
+GSE39278,GSM959875,Skin_NonlesionalAD_9,"Skin, nonlesional atopic dermatitis",gender: female-spayed ; age (years): 9 ; breed: Labrador Retriever ; disease severity: 51 ; biopsy site: medial thigh ; medications: none,C_NL,C_NL,CURATED: non-lesional AD skin,AD9
+GSE39278,GSM959876,Skin_NonlesionalAD_10,"Skin, nonlesional atopic dermatitis",gender: female-spayed ; age (years): 5 ; breed: West Highland White Terrier ; disease severity: 7 (p) ; biopsy site: groin region ; medications: Simplicef 100mg SID; Hydroxyzine 25mg BID,C_NL,C_NL,CURATED: non-lesional AD skin,AD10
+GSE39278,GSM959877,Skin_NonlesionalAD_11,"Skin, nonlesional atopic dermatitis",gender: male-intact ; age (years): 6 ; breed: Old English Sheepdog ; disease severity: 9 (p) ; biopsy site: cranial elbow ; medications: none,C_NL,C_NL,CURATED: non-lesional AD skin,AD11
+GSE39278,GSM959878,Skin_NonlesionalAD_12,"Skin, nonlesional atopic dermatitis",gender: female-spayed ; age (years): 4 ; breed: Labrador Retriever ; disease severity: 9 (p) ; biopsy site: cranial aspect of the shoulder ; medications: none,C_NL,C_NL,CURATED: non-lesional AD skin,AD12
+GSE39278,GSM959879,Skin_NonlesionalAD_13,"Skin, nonlesional atopic dermatitis",gender: male-neutered ; age (years): 1 ; breed: Bichon Frise ; disease severity: 10 (p) ; biopsy site: inner thigh ; medications: none,C_NL,C_NL,CURATED: non-lesional AD skin,AD13
+GSE39278,GSM959880,Skin_AcuteLesionalAD_1,"Skin, acute lesional atopic dermatitis",gender: female-spayed ; age (years): 3 ; breed: English Setter ; disease severity: 51 ; biopsy site: scapula ; medications: Cephalexin 750mg BID,C_L,C_L,CURATED: acute lesional AD skin,AD1
+GSE39278,GSM959881,Skin_AcuteLesionalAD_2,"Skin, acute lesional atopic dermatitis",gender: female-spayed ; age (years): 4 ; breed: Pug ; disease severity: 7 (p) ; biopsy site: scapula ; medications: Marbofloxacin 55mg SID,C_L,C_L,CURATED: acute lesional AD skin,AD2
+GSE39278,GSM959882,Skin_AcuteLesionalAD_3,"Skin, acute lesional atopic dermatitis",gender: female-spayed ; age (years): 2 ; breed: German Shepherd ; disease severity: 30 ; biopsy site: axillary region ; medications: Cephalexin 750mg BID,C_L,C_L,CURATED: acute lesional AD skin,AD3
+GSE39278,GSM959883,Skin_AcuteLesionalAD_4,"Skin, acute lesional atopic dermatitis",gender: male-neutered ; age (years): 7 ; breed: Soft Coat Wheat Terrier ; disease severity: 21 ; biopsy site: lumbar region ; medications: none,C_L,C_L,CURATED: acute lesional AD skin,AD4
+GSE39278,GSM959884,Skin_AcuteLesionalAD_5,"Skin, acute lesional atopic dermatitis",gender: male-neutered ; age (years): 2 ; breed: Shih tzu ; disease severity: 24 ; biopsy site: lateral chest ; medications: Simplicef 50mg SID; antihistamine,C_L,C_L,CURATED: acute lesional AD skin,AD5
+GSE39278,GSM959885,Skin_AcuteLesionalAD_6,"Skin, acute lesional atopic dermatitis",gender: male-neutered ; age (years): 1 ; breed: Labrador Retriever ; disease severity: 23 ; biopsy site: commissure of the mouth ; medications: none,C_L,C_L,CURATED: acute lesional AD skin,AD6
+GSE39278,GSM959886,Skin_AcuteLesionalAD_7,"Skin, acute lesional atopic dermatitis",gender: female-spayed ; age (years): 7 ; breed: Labrador Retriever ; disease severity: 30 ; biopsy site: para-lumbar region ; medications: none,C_L,C_L,CURATED: acute lesional AD skin,AD7
+GSE39278,GSM959887,Skin_AcuteLesionalAD_8,"Skin, acute lesional atopic dermatitis",gender: male-neutered ; age (years): 6 ; breed: American Staffordshire Terrier ; disease severity: 63 ; biopsy site: flank region ; medications: none,C_L,C_L,CURATED: acute lesional AD skin,AD8
+GSE39278,GSM959888,Skin_AcuteLesionalAD_9,"Skin, acute lesional atopic dermatitis",gender: female-spayed ; age (years): 9 ; breed: Labrador Retriever ; disease severity: 51 ; biopsy site: medial thigh ; medications: none,C_L,C_L,CURATED: acute lesional AD skin,AD9
+GSE39278,GSM959889,Skin_AcuteLesionalAD_10,"Skin, acute lesional atopic dermatitis",gender: female-spayed ; age (years): 5 ; breed: West Highland White Terrier ; disease severity: 7 (p) ; biopsy site: groin region ; medications: Simplicef 100mg SID; Hydroxyzine 25mg BID,C_L,C_L,CURATED: acute lesional AD skin,AD10
+GSE39278,GSM959890,Skin_AcuteLesionalAD_11,"Skin, acute lesional atopic dermatitis",gender: male-intact ; age (years): 6 ; breed: Old English Sheepdog ; disease severity: 9 (p) ; biopsy site: cranial elbow ; medications: none,C_L,C_L,CURATED: acute lesional AD skin,AD11
+GSE39278,GSM959891,Skin_AcuteLesionalAD_12,"Skin, acute lesional atopic dermatitis",gender: female-spayed ; age (years): 4 ; breed: Labrador Retriever ; disease severity: 9 (p) ; biopsy site: cranial aspect of the shoulder ; medications: none,C_L,C_L,CURATED: acute lesional AD skin,AD12
+GSE39278,GSM959892,Skin_AcuteLesionalAD_13,"Skin, acute lesional atopic dermatitis",gender: male-neutered ; age (years): 1 ; breed: Bichon Frise ; disease severity: 10 (p) ; biopsy site: inner thigh ; medications: none,C_L,C_L,CURATED: acute lesional AD skin,AD13
+GSE39278,GSM959893,Skin_Normal_1,"Skin, healthy",gender: female-spayed ; age (years): 3 ; breed: English Setter ; disease severity: Not applicable ; biopsy site: caudal aspect shoulder ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959894,Skin_Normal_2,"Skin, healthy",gender: female-spayed ; age (years): 4 ; breed: Pug ; disease severity: Not applicable ; biopsy site: caudal aspect shoulder ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959895,Skin_Normal_3,"Skin, healthy",gender: female-spayed ; age (years): 3 ; breed: Shih tzu ; disease severity: Not applicable ; biopsy site: caudal to the shoulder ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959896,Skin_Normal_4,"Skin, healthy",gender: male-neutered ; age (years): 2 ; breed: Labrador mix ; disease severity: Not applicable ; biopsy site: commissure of the mouth ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959897,Skin_Normal_5,"Skin, healthy",gender: male-neutered ; age (years): 2 ; breed: Labrador Retriever ; disease severity: Not applicable ; biopsy site: commissure of the mouth ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959898,Skin_Normal_6,"Skin, healthy",gender: male-neutered ; age (years): 8 ; breed: Labrador Retriever ; disease severity: Not applicable ; biopsy site: flank area ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959899,Skin_Normal_7,"Skin, healthy",gender: male-neutered ; age (years): 9 ; breed: Greyhound ; disease severity: Not applicable ; biopsy site: flank area ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959900,Skin_Normal_8,"Skin, healthy",gender: female-spayed ; age (years): 9 ; breed: Labrador Retriever ; disease severity: Not applicable ; biopsy site: inner thigh ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959901,Skin_Normal_9,"Skin, healthy",gender: male-neutered ; age (years): 7 ; breed: West Highland White Terrier ; disease severity: Not applicable ; biopsy site: groin region ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959902,Skin_Normal_10,"Skin, healthy",gender: male-neutered ; age (years): 4 ; breed: Labrador Retriever ; disease severity: Not applicable ; biopsy site: cranial aspect of shoulder ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959903,Skin_Normal_11,"Skin, healthy",gender: female-spayed ; age (years): 3 ; breed: Gordon Setter ; disease severity: Not applicable ; biopsy site: scapula ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959904,Skin_Normal_12,"Skin, healthy",gender: male-neutered ; age (years): 8 ; breed: Labrador Retriever ; disease severity: Not applicable ; biopsy site: para-lumbar region ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE39278,GSM959905,Skin_Normal_13,"Skin, healthy",gender: male-neutered ; age (years): 9 ; breed: Golden Retriever ; disease severity: Not applicable ; biopsy site: scapula ; medications: none,C_N,C_N,CURATED: healthy dog,
+GSE58442,GSM1411137,A_2838_0h,skin_untreated_0h,group: sensitized dogs ; animal #: 2838 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,unused control type M_CTRL_BASELINE,2838
+GSE58442,GSM1411138,A_2838_6h_A,skin_treated_allergen_6h,group: sensitized dogs ; animal #: 2838 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,challenged at non-target time (6.0 h),2838
+GSE58442,GSM1411139,A_2838_6h_S,skin_treated_saline_6h,group: sensitized dogs ; animal #: 2838 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,vehicle control at non-target time 6.0 h,2838
+GSE58442,GSM1411140,A_2838_24h_A,skin_treated_allergen_24h,group: sensitized dogs ; animal #: 2838 ; time: 24h ; treatment: allergen ; tissue: skin,M_CH,M_CH,allergen-challenged at target time 24.0 h,2838
+GSE58442,GSM1411141,A_2838_24h_S,skin_treated_saline_24h,group: sensitized dogs ; animal #: 2838 ; time: 24h ; treatment: saline ; tissue: skin,M_CTRL,M_CTRL,control = M_CTRL_VEHICLE,2838
+GSE58442,GSM1411142,A_2839_0h,skin_untreated_0h,group: sensitized dogs ; animal #: 2839 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,unused control type M_CTRL_BASELINE,2839
+GSE58442,GSM1411143,A_2839_6h_A,skin_treated_allergen_6h,group: sensitized dogs ; animal #: 2839 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,challenged at non-target time (6.0 h),2839
+GSE58442,GSM1411144,A_2839_6h_S,skin_treated_saline_6h,group: sensitized dogs ; animal #: 2839 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,vehicle control at non-target time 6.0 h,2839
+GSE58442,GSM1411145,A_2839_24h_A,skin_treated_allergen_24h,group: sensitized dogs ; animal #: 2839 ; time: 24h ; treatment: allergen ; tissue: skin,M_CH,M_CH,allergen-challenged at target time 24.0 h,2839
+GSE58442,GSM1411146,A_2839_24h_S,skin_treated_saline_24h,group: sensitized dogs ; animal #: 2839 ; time: 24h ; treatment: saline ; tissue: skin,M_CTRL,M_CTRL,control = M_CTRL_VEHICLE,2839
+GSE58442,GSM1411147,A_2840_0h,skin_untreated_0h,group: sensitized dogs ; animal #: 2840 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,unused control type M_CTRL_BASELINE,2840
+GSE58442,GSM1411148,A_2840_6h_A,skin_treated_allergen_6h,group: sensitized dogs ; animal #: 2840 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,challenged at non-target time (6.0 h),2840
+GSE58442,GSM1411149,A_2840_6h_S,skin_treated_saline_6h,group: sensitized dogs ; animal #: 2840 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,vehicle control at non-target time 6.0 h,2840
+GSE58442,GSM1411150,A_2840_24h_A,skin_treated_allergen_24h,group: sensitized dogs ; animal #: 2840 ; time: 24h ; treatment: allergen ; tissue: skin,M_CH,M_CH,allergen-challenged at target time 24.0 h,2840
+GSE58442,GSM1411151,A_2840_24h_S,skin_treated_saline_24h,group: sensitized dogs ; animal #: 2840 ; time: 24h ; treatment: saline ; tissue: skin,M_CTRL,M_CTRL,control = M_CTRL_VEHICLE,2840
+GSE58442,GSM1411152,A_2841_0h,skin_untreated_0h,group: sensitized dogs ; animal #: 2841 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,unused control type M_CTRL_BASELINE,2841
+GSE58442,GSM1411153,A_2841_6h_A,skin_treated_allergen_6h,group: sensitized dogs ; animal #: 2841 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,challenged at non-target time (6.0 h),2841
+GSE58442,GSM1411154,A_2841_6h_S,skin_treated_saline_6h,group: sensitized dogs ; animal #: 2841 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,vehicle control at non-target time 6.0 h,2841
+GSE58442,GSM1411155,A_2841_24h_A,skin_treated_allergen_24h,group: sensitized dogs ; animal #: 2841 ; time: 24h ; treatment: allergen ; tissue: skin,M_CH,M_CH,allergen-challenged at target time 24.0 h,2841
+GSE58442,GSM1411156,A_2841_24h_S,skin_treated_saline_24h,group: sensitized dogs ; animal #: 2841 ; time: 24h ; treatment: saline ; tissue: skin,M_CTRL,M_CTRL,control = M_CTRL_VEHICLE,2841
+GSE58442,GSM1411157,A_2853_0h,skin_untreated_0h,group: sensitized dogs ; animal #: 2853 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,unused control type M_CTRL_BASELINE,2853
+GSE58442,GSM1411158,A_2853_6h_A,skin_treated_allergen_6h,group: sensitized dogs ; animal #: 2853 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,challenged at non-target time (6.0 h),2853
+GSE58442,GSM1411159,A_2853_6h_S,skin_treated_saline_6h,group: sensitized dogs ; animal #: 2853 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,vehicle control at non-target time 6.0 h,2853
+GSE58442,GSM1411160,A_2853_24h_A,skin_treated_allergen_24h,group: sensitized dogs ; animal #: 2853 ; time: 24h ; treatment: allergen ; tissue: skin,M_CH,M_CH,allergen-challenged at target time 24.0 h,2853
+GSE58442,GSM1411161,A_2853_24h_S,skin_treated_saline_24h,group: sensitized dogs ; animal #: 2853 ; time: 24h ; treatment: saline ; tissue: skin,M_CTRL,M_CTRL,control = M_CTRL_VEHICLE,2853
+GSE58442,GSM1411162,A_2855_0h,skin_untreated_0h,group: sensitized dogs ; animal #: 2855 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,unused control type M_CTRL_BASELINE,2855
+GSE58442,GSM1411163,A_2855_6h_A,skin_treated_allergen_6h,group: sensitized dogs ; animal #: 2855 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,challenged at non-target time (6.0 h),2855
+GSE58442,GSM1411164,A_2855_6h_S,skin_treated_saline_6h,group: sensitized dogs ; animal #: 2855 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,vehicle control at non-target time 6.0 h,2855
+GSE58442,GSM1411165,A_2855_24h_A,skin_treated_allergen_24h,group: sensitized dogs ; animal #: 2855 ; time: 24h ; treatment: allergen ; tissue: skin,M_CH,M_CH,allergen-challenged at target time 24.0 h,2855
+GSE58442,GSM1411166,A_2855_24h_S,skin_treated_saline_24h,group: sensitized dogs ; animal #: 2855 ; time: 24h ; treatment: saline ; tissue: skin,M_CTRL,M_CTRL,control = M_CTRL_VEHICLE,2855
+GSE58442,GSM1411167,N_2704_0h,skin_untreated_0h,group: not sensitized dogs ; animal #: 2704 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2704
+GSE58442,GSM1411168,N_2704_6h_A,skin_treated_allergen_6h,group: not sensitized dogs ; animal #: 2704 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2704
+GSE58442,GSM1411169,N_2704_6h_S,skin_treated_saline_6h,group: not sensitized dogs ; animal #: 2704 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2704
+GSE58442,GSM1411170,N_2704_24h_A,skin_treated_allergen_24h,group: not sensitized dogs ; animal #: 2704 ; time: 24h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2704
+GSE58442,GSM1411171,N_2704_24h_S,skin_treated_saline_24h,group: not sensitized dogs ; animal #: 2704 ; time: 24h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2704
+GSE58442,GSM1411172,N_2716_0h,skin_untreated_0h,group: not sensitized dogs ; animal #: 2716 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2716
+GSE58442,GSM1411173,N_2716_6h_A,skin_treated_allergen_6h,group: not sensitized dogs ; animal #: 2716 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2716
+GSE58442,GSM1411174,N_2716_6h_S,skin_treated_saline_6h,group: not sensitized dogs ; animal #: 2716 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2716
+GSE58442,GSM1411175,N_2716_24h_A,skin_treated_allergen_24h,group: not sensitized dogs ; animal #: 2716 ; time: 24h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2716
+GSE58442,GSM1411176,N_2716_24h_S,skin_treated_saline_24h,group: not sensitized dogs ; animal #: 2716 ; time: 24h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2716
+GSE58442,GSM1411177,N_2800_0h,skin_untreated_0h,group: not sensitized dogs ; animal #: 2800 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2800
+GSE58442,GSM1411178,N_2800_6h_A,skin_treated_allergen_6h,group: not sensitized dogs ; animal #: 2800 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2800
+GSE58442,GSM1411179,N_2800_6h_S,skin_treated_saline_6h,group: not sensitized dogs ; animal #: 2800 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2800
+GSE58442,GSM1411180,N_2800_24h_A,skin_treated_allergen_24h,group: not sensitized dogs ; animal #: 2800 ; time: 24h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2800
+GSE58442,GSM1411181,N_2800_24h_S,skin_treated_saline_24h,group: not sensitized dogs ; animal #: 2800 ; time: 24h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2800
+GSE58442,GSM1411182,N_2802_0h,skin_untreated_0h,group: not sensitized dogs ; animal #: 2802 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2802
+GSE58442,GSM1411183,N_2802_6h_A,skin_treated_allergen_6h,group: not sensitized dogs ; animal #: 2802 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2802
+GSE58442,GSM1411184,N_2802_6h_S,skin_treated_saline_6h,group: not sensitized dogs ; animal #: 2802 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2802
+GSE58442,GSM1411185,N_2802_24h_A,skin_treated_allergen_24h,group: not sensitized dogs ; animal #: 2802 ; time: 24h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2802
+GSE58442,GSM1411186,N_2802_24h_S,skin_treated_saline_24h,group: not sensitized dogs ; animal #: 2802 ; time: 24h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2802
+GSE58442,GSM1411187,N_2845_0h,skin_untreated_0h,group: not sensitized dogs ; animal #: 2845 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2845
+GSE58442,GSM1411188,N_2845_6h_A,skin_treated_allergen_6h,group: not sensitized dogs ; animal #: 2845 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2845
+GSE58442,GSM1411189,N_2845_6h_S,skin_treated_saline_6h,group: not sensitized dogs ; animal #: 2845 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2845
+GSE58442,GSM1411190,N_2845_24h_A,skin_treated_allergen_24h,group: not sensitized dogs ; animal #: 2845 ; time: 24h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2845
+GSE58442,GSM1411191,N_2845_24h_S,skin_treated_saline_24h,group: not sensitized dogs ; animal #: 2845 ; time: 24h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2845
+GSE58442,GSM1411192,N_2847_0h,skin_untreated_0h,group: not sensitized dogs ; animal #: 2847 ; time: 0h ; treatment: none ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2847
+GSE58442,GSM1411193,N_2847_6h_A,skin_treated_allergen_6h,group: not sensitized dogs ; animal #: 2847 ; time: 6h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2847
+GSE58442,GSM1411194,N_2847_6h_S,skin_treated_saline_6h,group: not sensitized dogs ; animal #: 2847 ; time: 6h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2847
+GSE58442,GSM1411195,N_2847_24h_A,skin_treated_allergen_24h,group: not sensitized dogs ; animal #: 2847 ; time: 24h ; treatment: allergen ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2847
+GSE58442,GSM1411196,N_2847_24h_S,skin_treated_saline_24h,group: not sensitized dogs ; animal #: 2847 ; time: 24h ; treatment: saline ; tissue: skin,EXCLUDE,EXCLUDE,non-sensitised animal (not part of the atopic-model contrast),2847
+GSE74136,GSM1911049,skin from control side at 6hrs dog #1,skin biopsy (control) at 6 hrs,dog: 1 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: control-side,EXCLUDE,M_CTRL,CURATED: control side (6hrs; the only control time point),1
+GSE74136,GSM1911050,skin from control side at 6hrs dog #2,skin biopsy (control) at 6 hrs,dog: 2 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: control-side,EXCLUDE,M_CTRL,CURATED: control side (6hrs; the only control time point),2
+GSE74136,GSM1911051,skin from control side at 6hrs dog #3,skin biopsy (control) at 6 hrs,dog: 3 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: control-side,EXCLUDE,M_CTRL,CURATED: control side (6hrs; the only control time point),3
+GSE74136,GSM1911052,skin from control side at 6hrs dog #4,skin biopsy (control) at 6 hrs,dog: 4 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: control-side,EXCLUDE,M_CTRL,CURATED: control side (6hrs; the only control time point),4
+GSE74136,GSM1911053,skin from control side at 6hrs dog #5,skin biopsy (control) at 6 hrs,dog: 5 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: control-side,EXCLUDE,M_CTRL,CURATED: control side (6hrs; the only control time point),5
+GSE74136,GSM1911054,skin from control side at 6hrs dog #6,skin biopsy (control) at 6 hrs,dog: 6 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: control-side,EXCLUDE,M_CTRL,CURATED: control side (6hrs; the only control time point),6
+GSE74136,GSM1911055,skin from control side at 6hrs dog #7,skin biopsy (control) at 6 hrs,dog: 7 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: control-side,EXCLUDE,M_CTRL,CURATED: control side (6hrs; the only control time point),7
+GSE74136,GSM1911056,skin from control side at 6hrs dog #8,skin biopsy (control) at 6 hrs,dog: 8 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: control-side,EXCLUDE,M_CTRL,CURATED: control side (6hrs; the only control time point),8
+GSE74136,GSM1911057,skin from challenged side at 6hrs dog #1,skin biopsy (challenge) at 6 hrs,dog: 1 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (6hrs),1
+GSE74136,GSM1911058,skin from challenged side at 6hrs dog #2,skin biopsy (challenge) at 6 hrs,dog: 2 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (6hrs),2
+GSE74136,GSM1911059,skin from challenged side at 6hrs dog #3,skin biopsy (challenge) at 6 hrs,dog: 3 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (6hrs),3
+GSE74136,GSM1911060,skin from challenged side at 6hrs dog #4,skin biopsy (challenge) at 6 hrs,dog: 4 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (6hrs),4
+GSE74136,GSM1911061,skin from challenged side at 6hrs dog #5,skin biopsy (challenge) at 6 hrs,dog: 5 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (6hrs),5
+GSE74136,GSM1911062,skin from challenged side at 6hrs dog #6,skin biopsy (challenge) at 6 hrs,dog: 6 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (6hrs),6
+GSE74136,GSM1911063,skin from challenged side at 6hrs dog #7,skin biopsy (challenge) at 6 hrs,dog: 7 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (6hrs),7
+GSE74136,GSM1911064,skin from challenged side at 6hrs dog #8,skin biopsy (challenge) at 6 hrs,dog: 8 ; tissue: skin biopsies ; time point: 6 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (6hrs),8
+GSE74136,GSM1911065,skin from challenged side at 24hrs dog #1,skin biopsy (challenge) at 24 hrs,dog: 1 ; tissue: skin biopsies ; time point: 24 hrs ; treatment: HDM-challenged side,M_CH,M_CH,CURATED: HDM-challenged side at 24 h,1
+GSE74136,GSM1911066,skin from challenged side at 24hrs dog #2,skin biopsy (challenge) at 24 hrs,dog: 2 ; tissue: skin biopsies ; time point: 24 hrs ; treatment: HDM-challenged side,M_CH,M_CH,CURATED: HDM-challenged side at 24 h,2
+GSE74136,GSM1911067,skin from challenged side at 24hrs dog #3,skin biopsy (challenge) at 24 hrs,dog: 3 ; tissue: skin biopsies ; time point: 24 hrs ; treatment: HDM-challenged side,M_CH,M_CH,CURATED: HDM-challenged side at 24 h,3
+GSE74136,GSM1911068,skin from challenged side at 24hrs dog #4,skin biopsy (challenge) at 24 hrs,dog: 4 ; tissue: skin biopsies ; time point: 24 hrs ; treatment: HDM-challenged side,M_CH,M_CH,CURATED: HDM-challenged side at 24 h,4
+GSE74136,GSM1911069,skin from challenged side at 24hrs dog #5,skin biopsy (challenge) at 24 hrs,dog: 5 ; tissue: skin biopsies ; time point: 24 hrs ; treatment: HDM-challenged side,M_CH,M_CH,CURATED: HDM-challenged side at 24 h,5
+GSE74136,GSM1911070,skin from challenged side at 24hrs dog #6,skin biopsy (challenge) at 24 hrs,dog: 6 ; tissue: skin biopsies ; time point: 24 hrs ; treatment: HDM-challenged side,M_CH,M_CH,CURATED: HDM-challenged side at 24 h,6
+GSE74136,GSM1911071,skin from challenged side at 24hrs dog #7,skin biopsy (challenge) at 24 hrs,dog: 7 ; tissue: skin biopsies ; time point: 24 hrs ; treatment: HDM-challenged side,M_CH,M_CH,CURATED: HDM-challenged side at 24 h,7
+GSE74136,GSM1911072,skin from challenged side at 24hrs dog #8,skin biopsy (challenge) at 24 hrs,dog: 8 ; tissue: skin biopsies ; time point: 24 hrs ; treatment: HDM-challenged side,M_CH,M_CH,CURATED: HDM-challenged side at 24 h,8
+GSE74136,GSM1911073,skin from challenged side at 48hrs dog #1,skin biopsy (challenge) at 48 hrs,dog: 1 ; tissue: skin biopsies ; time point: 48 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (48hrs),1
+GSE74136,GSM1911074,skin from challenged side at 48hrs dog #2,skin biopsy (challenge) at 48 hrs,dog: 2 ; tissue: skin biopsies ; time point: 48 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (48hrs),2
+GSE74136,GSM1911075,skin from challenged side at 48hrs dog #3,skin biopsy (challenge) at 48 hrs,dog: 3 ; tissue: skin biopsies ; time point: 48 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (48hrs),3
+GSE74136,GSM1911076,skin from challenged side at 48hrs dog #4,skin biopsy (challenge) at 48 hrs,dog: 4 ; tissue: skin biopsies ; time point: 48 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (48hrs),4
+GSE74136,GSM1911077,skin from challenged side at 48hrs dog #5,skin biopsy (challenge) at 48 hrs,dog: 5 ; tissue: skin biopsies ; time point: 48 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (48hrs),5
+GSE74136,GSM1911078,skin from challenged side at 48hrs dog #6,skin biopsy (challenge) at 48 hrs,dog: 6 ; tissue: skin biopsies ; time point: 48 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (48hrs),6
+GSE74136,GSM1911079,skin from challenged side at 48hrs dog #7,skin biopsy (challenge) at 48 hrs,dog: 7 ; tissue: skin biopsies ; time point: 48 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (48hrs),7
+GSE74136,GSM1911080,skin from challenged side at 48hrs dog #8,skin biopsy (challenge) at 48 hrs,dog: 8 ; tissue: skin biopsies ; time point: 48 hrs ; treatment: HDM-challenged side,EXCLUDE,EXCLUDE,CURATED: challenged side at non-target time (48hrs),8
